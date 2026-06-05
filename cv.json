@@ -1,0 +1,328 @@
+{
+  "basics": {
+    "name": "Abraham Escalona",
+    "label": "Desarrollador de Software | Ingeniero de Software Full-Stack",
+    "image": "/me.jpg",
+    "email": "abr.code.es@gmail.com",
+    "phone": "+58 412 905 57 80",
+    "url": "",
+    "summary": "Ingeniero de Software Full-Stack con especialización en arquitecturas escalables y soluciones transaccionales. Con 8+ años de experiencia liderando proyectos críticos en sectores de Frontend y Backend, dedicado a diseñar sistemas que integran eficiencia operativa con innovación tecnológica.",
+    "location": {
+      "address": "Av. intervecinal Colinas de Santa Monica, Urb. Nelson Mandela, Torre C",
+      "postalCode": "1080",
+      "city": "Caracas",
+      "countryCode": "VE",
+      "region": "Venezuela"
+    },
+    "profiles": []
+  },
+  "work": [
+    {
+      "name": "Danube C.A",
+      "position": "Ingeniero de Software Full Stack",
+      "url": "https://danube.services/",
+      "startDate": "2020-05-20",
+      "endDate": "2025-01-01",
+      "summary": "Lideré el desarrollo de múltiples sistemas críticos, incluyendo un ERP corporativo, plataformas para el SENIAT y sistemas de cotización para PDVSA",
+      "highlights": [
+        "Lideré el desarrollo en el ERP (Laravel + Vue.js), creando módulos de post-venta que agilizaron en 70% la generación de órdenes de compras",
+        "Participé del desarrollo de API REST (Spring Boot) para el SENIAT para el cálculo de multas extemporáneas",
+        "Desarrollé sistemas de cotización (SICOT) para PDVSA integrando normativas en 200+ proyectos anuales",
+        "Lideré el desarrollo en el ERP (Laravel + Vue.js) Desarrollé el módulo de retención de impuestos aplicado a facturas",
+        "Participé del desarrollo de como lideré el desarrollo del frontend en el Sistema de Pagos de servicios del BNC"
+      ]
+    },
+    {
+      "name": "Paytech C.A",
+      "position": "Desarrollador de Software senior",
+      "url": "https://paytechcorp.com/",
+      "startDate": "2018-08-01",
+      "endDate": "2020-05-10",
+      "summary": "Desarrollador parte del equipo de CRM en PHP, optimizando flujos operativos para 1,200+ puntos de venta.",
+      "highlights": [
+        "Desarrollé la página web de Paytech C.A",
+        "Implementé un sistema de monitoreo unificado para soporte técnico que automatizaba la detección de fallas en POS",
+        "Reduje las incidencias recurrentes en un 35% mediante validaciones en tiempo real"
+      ]
+    },
+    {
+      "name": "PostInt C.A",
+      "position": "Programador junior",
+      "url": "https://aresgroup.tech/",
+      "startDate": "2017-10-01",
+      "endDate": "2018-07-10",
+      "summary": "Programador junior en Postint, donde desarrolle paginas web para clientes con wordpress y moodle. sitema de monitoreo por medio de mapas interactivos.",
+      "highlights": [
+        "Desarrollé paginas web para clientes Postint con wordpress",
+        "Configuré un sistema de clases online para niños con moodle para clientes Tetra",
+        "Desarrollé un sistema de monitoreo por medio de mapas interactivos para clientes Venepost"
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Organization",
+      "position": "Volunteer",
+      "url": "https://organization.com/",
+      "startDate": "2012-01-01",
+      "endDate": "2013-01-01",
+      "summary": "Description…",
+      "highlights": ["Awarded 'Volunteer of the Month'"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "UPTECMS",
+      "url": "https://www.instagram.com/uptecms_dgc?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+      "area": "Ingeniería en Informática",
+      "studyType": "Ingeniero",
+      "startDate": "2017-10-08",
+      "endDate": "2024-05-18",
+      "score": "16/20",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Vue",
+      "level": "Avanzado",
+      "keywords": ["Frontend", "JavaScript Framework", "Danube C.A", "SICOT"]
+    },
+    {
+      "name": "Svelte",
+      "level": "Avanzado",
+      "keywords": ["Frontend", "JavaScript Framework"]
+    },
+    {
+      "name": "React",
+      "level": "Avanzado",
+      "keywords": ["Frontend", "JavaScript Library"]
+    },
+    {
+      "name": "Angular",
+      "level": "Avanzado",
+      "keywords": ["Frontend", "JavaScript Framework", "SENIAT"]
+    },
+    {
+      "name": "Node",
+      "level": "Avanzado",
+      "keywords": ["Backend", "JavaScript", "Servidor"]
+    },
+    {
+      "name": "PHP",
+      "level": "Avanzado",
+      "keywords": ["Backend", "Servidor", "Paytech C.A", "CRM"]
+    },
+    {
+      "name": "Golang",
+      "level": "Avanzado",
+      "keywords": ["Backend", "Servidor", "Escalabilidad"]
+    },
+    {
+      "name": "MySQL",
+      "level": "Avanzado",
+      "keywords": ["Bases de Datos", "SQL", "Backend"]
+    },
+    {
+      "name": "PostgreSQL",
+      "level": "Avanzado",
+      "keywords": ["Bases de Datos", "SQL", "Backend"]
+    },
+    {
+      "name": "SvelteKit",
+      "level": "Avanzado",
+      "keywords": ["Frontend", "Framework"]
+    },
+    {
+      "name": "Nuxt.js",
+      "level": "Avanzado",
+      "keywords": ["Frontend", "Vue Framework", "BNC"]
+    },
+    {
+      "name": "Next.js",
+      "level": "Avanzado",
+      "keywords": ["Frontend", "React Framework", "Histori Studio"]
+    },
+    {
+      "name": "Astro",
+      "level": "Avanzado",
+      "keywords": ["Frontend", "Rendimiento", "Intercacao"]
+    },
+    {
+      "name": "Laravel",
+      "level": "Avanzado",
+      "keywords": ["Backend", "PHP Framework", "ERP", "SICOT"]
+    },
+    {
+      "name": "Express",
+      "level": "Avanzado",
+      "keywords": ["Backend", "Node.js Framework"]
+    },
+    {
+      "name": "Flutter",
+      "level": "Intermedio",
+      "keywords": ["Mobile", "Cross-platform"]
+    },
+    {
+      "name": "React Native",
+      "level": "Intermedio",
+      "keywords": ["Mobile", "Cross-platform"]
+    },
+    {
+      "name": "KMP",
+      "level": "Intermedio",
+      "keywords": ["Mobile", "Kotlin Multiplatform"]
+    },
+    {
+      "name": "Git",
+      "level": "Avanzado",
+      "keywords": ["Control de Versiones", "Colaboración"]
+    },
+    {
+      "name": "Docker",
+      "level": "Avanzado",
+      "keywords": ["DevOps", "Contenedores"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Advanced"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Wildlife",
+      "keywords": ["Ferrets", "Unicorns"]
+    }
+  ],
+  "references": [
+    {
+      "name": "Jane Doe",
+      "reference": "Reference…"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ERP Corporativo (Danube C.A)",
+      "isActive": true,
+      "description": "Desarrollo de sistema de gestión empresarial integral con módulos administrativos y fiscales.",
+      "highlights": [
+        "Laravel + Vue.js",
+        "+70% Eficiencia en Compras",
+        "Automatización Fiscal",
+        "PostgreSQL"
+      ],
+      "url": "https://danube.services/"
+    },
+    {
+      "name": "Modulo de Multas Extemporáneas (SENIAT)",
+      "isActive": true,
+      "description": "Sistema para el ente tributario encargado de procesar cálculos complejos y consultas de contribuyentes.",
+      "highlights": [
+        "Spring Boot + Angular",
+        "API REST Transaccional",
+        "Cálculo Masivo",
+        "Java"
+      ],
+      "url": ""
+    },
+    {
+      "name": "SICOT (PDVSA)",
+      "isActive": true,
+      "description": "Sistema de cotización para proyectos del sector publicos bajo normativas vigentes donde se implemento un módulo de planillas APU para estimación de costos.",
+      "highlights": [
+        "Laravel + Vue.js",
+        "Módulo APU",
+        "200+ Proyectos Anuales",
+        "Firma Digital"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Sistema de Pagos BNC",
+      "isActive": true,
+      "description": "Interfaz de plataforma de pagos de servicios afiliados al Banco Nacional de Crédito.",
+      "highlights": [
+        "Nuxt.js + Node.js",
+        "Core Bancario API",
+        "UX Transaccional",
+        "Conciliación Real-time"
+      ],
+      "url": ""
+    },
+    {
+      "name": "CRM Corporativo (Paytech C.A)",
+      "isActive": true,
+      "description": "Sistema de gestión de relaciones con clientes y monitoreo de terminales de venta por medio de mapas interactivos y modulos de geolocalización. ",
+      "highlights": [
+        "Laravel + leafletjs",
+        "-35% Incidencias POS",
+        "Geolocalización",
+        "Análisis Comercial"
+      ],
+      "url": "https://paytechcorp.com/"
+    },
+    {
+      "name": "Sistema de Monitoreo Venepost",
+      "isActive": true,
+      "description": "Desarrollo de monitoreo geográfico mediante mapas interactivos.",
+      "highlights": [
+        "PHP + Laravel",
+        "Mapas Interactivos",
+        "Tracking Real-time"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Plataforma Educativa Tetra",
+      "isActive": true,
+      "description": "Configuración y despliegue de sistema de aprendizaje en línea, para universidad online.",
+      "highlights": ["Moodle."],
+      "url": ""
+    },
+    {
+      "name": "Histori Studio",
+      "isActive": true,
+      "description": "Plataforma unificada de gestión administrativa para estudios de tatuajes, para controlar citas, clientes y ventas, Gestión de agenda de citas y captación de clientes.",
+      "highlights": [
+        "Next.js + TypeScript",
+        "Automatización Email",
+        "Gestión de Agenda",
+        "Control de Ventas"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Intercacao",
+      "isActive": true,
+      "description": "Pagina web de la chocolatería Intercacao, gestor de contenido y tienda online de la chocolatera mas grande de Venezuela.",
+      "highlights": [
+        "Astro.js + Strapi",
+        "Performance +200%",
+        "Headless CMS",
+        "E-commerce"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Aion Money",
+      "isActive": false,
+      "description": "Herramienta de gestión de finanzas personales con inteligencia artificial.",
+      "highlights": [
+        "Flutter + Dart",
+        "Machine Learning",
+        "IA de Clasificación",
+        "Cross-platform"
+      ],
+      "url": ""
+    }
+  ]
+}

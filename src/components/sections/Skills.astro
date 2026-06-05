@@ -1,0 +1,123 @@
+---
+import Section from "../Section.astro"
+import HTML from "@/icons/html.astro"
+import CSS from "@/icons/css.astro"
+import JavaScript from "@/icons/javascript.astro"
+import TypeScript from "@/icons/type.astro"
+import React from "@/icons/react.astro"
+import ReactNative from "@/icons/react.astro"
+import Node from "@/icons/node.astro"
+import MySQL from "@/icons/sql.astro"
+import Git from "@/icons/git.astro"
+import GitHub from "@/icons/GitHub.astro"
+import Tailwind from "@/icons/tailwind.astro"
+import Next from "@/icons/next.astro"
+import { skills } from "@cv"
+import Swift from "@/icons/swift.astro"
+import SwiftUI from "@/icons/swiftui.astro"
+import Kotlin from "@/icons/kotlin.astro"
+import Flutter from "@/icons/flutter.astro"
+import Angular from "@/icons/angular.astro"
+import Svelte from "@/icons/svelte.astro"
+import SvelteKit from "@/icons/svelteKit.astro"
+import PostgreSQL from "@/icons/postgresql.astro"
+import Vue from "@/icons/vue.astro"
+import Nuxt from "@/icons/nuxt.astro"
+import Express from "@/icons/express.astro"
+import GoLand from "@/icons/goland.astro"
+import Laravel from "@/icons/laravel.astro"
+import PHP from "@/icons/php.astro"
+import AstroIcon from "@/icons/AstroIcon.astro"
+import Docker from "@/icons/docker.astro"
+
+const SKILLS_ICONS: Record<string, any> = {
+  HTML,
+  CSS,
+  JavaScript,
+  TypeScript,
+  React,
+  ReactNative,
+  Node,
+  MySQL,
+  Git,
+  GitHub,
+  Next,
+  Tailwind,
+  Swift,
+  SwiftUI,
+  Kotlin,
+  Flutter,
+  Angular,
+  Svelte,
+  SvelteKit,
+  PostgreSQL,
+  Nuxt,
+  Vue,
+  Astro :AstroIcon,
+  Express,
+  GoLand,
+  Laravel,
+  PHP,
+  Docker
+}
+
+const SKILLS_ICON_ALIASES: Record<string, string> = {
+  "Next.js": "Next",
+  "Nuxt.js": "Nuxt",
+  "React Native": "ReactNative",
+  "Golang": "GoLand",
+  "KMP": "Kotlin"
+}
+
+---
+
+<Section title="Habilidades">
+  <ul>
+    {
+      skills.map(({ name }) => {
+        const iconName = SKILLS_ICON_ALIASES[name] ?? name
+        const Icon = SKILLS_ICONS[iconName]
+
+        return (
+          <li>
+            {Icon && <Icon />} <span>{name}</span>
+          </li>
+        )
+      })
+    }
+  </ul>
+</Section>
+
+<style>
+  ul {
+    display: inline-flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  li {
+    align-items: center;
+    background: #eee;
+    border-radius: 6px;
+    color: black;
+    display: flex;
+    font-size: 0.8rem;
+    font-weight: 500;
+    gap: 4px;
+    padding: 0.2rem 0.6rem;
+  }
+
+  li :global(svg) {
+    width: 16px;
+    height: 16px;
+    display: block;
+    flex-shrink: 0;
+  }
+
+  @media print {
+    li {
+      background: #eee;
+      color: #444;
+    }
+  }
+</style>
