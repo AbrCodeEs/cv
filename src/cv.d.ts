@@ -65,6 +65,8 @@ interface Skills {
   name: string
   level: string
   keywords: Array<string>
+  years?: number
+  category?: string
 }
 
 interface Awards {

@@ -1,7 +1,9 @@
 ---
 import Section from "../Section.astro"
+import { education as defaultEducation } from "@cv"
 
-import { education } from "@cv"
+interface Props { education?: typeof defaultEducation }
+const { education = defaultEducation } = Astro.props
 ---
 
 <Section title="Educación">

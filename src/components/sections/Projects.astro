@@ -1,11 +1,13 @@
 ---
 import GitHub from "@/icons/GitHub.astro"
 import Section from "../Section.astro"
+import { projects as defaultProjects } from "@cv"
 
-import { projects } from "@cv"
+interface Props { projects?: typeof defaultProjects }
+const { projects = defaultProjects } = Astro.props
 ---
 
-<Section title="Proyectos">
+<Section title="Proyectos" id="projects-section">
   <ul>
     {
       projects.map(

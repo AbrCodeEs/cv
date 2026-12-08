@@ -2,9 +2,10 @@
 import 'hotkeypad/reset.css'
 import 'hotkeypad/index.css'
 import { type SocialIcon } from "@/types"
-import { basics } from "@cv"
+import { basics as defaultBasics } from "@cv"
 
-const { profiles } = basics
+interface Props { profiles?: typeof defaultBasics.profiles }
+const { profiles = defaultBasics.profiles } = Astro.props
 
 const SOCIAL_ICONS: SocialIcon = {
   GitHub: `<svg
@@ -43,7 +44,7 @@ const SOCIAL_ICONS: SocialIcon = {
 `
 }
 
-const profilesInfo = profiles.map(({ network, url }) => {
+const profilesInfo = profiles.filter(({ url }: any) => url).map(({ network, url }: any) => {
   const icon = SOCIAL_ICONS[network]
   // @ts-ignore
   const firstLetter = network[0].toUpperCase()

@@ -1,0 +1,161 @@
+{
+  "basics": {
+    "name": "Abraham Escalona",
+    "label": "Senior Backend Engineer — PHP / Laravel / Node.js",
+    "image": "/me.jpg",
+    "email": "abr.code.es@gmail.com",
+    "phone": "+58 412 905 57 80",
+    "url": "",
+    "summary": "Senior Backend Engineer with 8+ years architecting high-throughput REST APIs, ERP modules, and transactional systems in PHP/Laravel, Node.js, Spring Boot, and Golang. Delivered mission-critical infrastructure for national government agencies and enterprise clients managing 200+ regulated projects annually. Fluent in Spanish and English. Remote-ready, UTC-4.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Caracas",
+      "countryCode": "VE",
+      "region": "Venezuela — Remote-ready, UTC-4"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "abr-code",
+        "url": "https://www.linkedin.com/in/abr-code"
+      },
+      {
+        "network": "GitHub",
+        "username": "AbrCodeEs",
+        "url": "https://github.com/AbrCodeEs"
+      },
+      {
+        "network": "Portfolio",
+        "username": "Abraham Escalona",
+        "url": ""
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Danube C.A",
+      "position": "Senior Full Stack Software Engineer",
+      "url": "https://danube.services/",
+      "startDate": "2020-05-20",
+      "endDate": "2025-01-01",
+      "summary": "Designed and delivered backend architecture for multiple enterprise platforms including a corporate ERP, government tax APIs, and a national oil company quotation system.",
+      "highlights": [
+        "Achieved a 70% reduction in purchase order generation time, measured by ERP operational logs, by engineering modular post-sales backend logic in Laravel and PostgreSQL.",
+        "Achieved full automation of tax fine calculations for Venezuela's national tax authority, measured by successful production deployment used by SENIAT officers daily, by building REST services with Spring Boot and a Java backend.",
+        "Achieved regulatory compliance management across 200+ engineering projects per year, measured by PDVSA's full platform adoption, by developing cost-estimation and APU workflow modules in Laravel.",
+        "Achieved zero-manual-step fiscal withholding on invoices, measured by elimination of all manual steps within the ERP billing cycle, by developing a tax retention module in Laravel.",
+        "Achieved continuous backend evolution of six enterprise production systems over 4+ years, measured by zero critical downtime incidents, by applying SOLID architecture, code review, and incremental delivery practices."
+      ]
+    },
+    {
+      "name": "Paytech C.A",
+      "position": "Senior Software Developer",
+      "url": "https://paytechcorp.com/",
+      "startDate": "2018-08-01",
+      "endDate": "2020-05-10",
+      "summary": "Built backend systems for a fintech company managing 1,200+ POS terminals, including CRM infrastructure and a real-time monitoring platform.",
+      "highlights": [
+        "Achieved a 35% reduction in recurring POS incidents, measured by internal support ticket volume, by implementing real-time automated fault detection and validation in PHP.",
+        "Achieved centralized monitoring of distributed POS infrastructure, measured by diagnostic speed improvement, by building a backend platform with geolocation data processing and REST API integration.",
+        "Achieved CRM feature delivery for 1,200+ commercial endpoints, measured by internal feature adoption, by developing new modules in PHP and MySQL."
+      ]
+    },
+    {
+      "name": "PostInt C.A",
+      "position": "Software Developer",
+      "url": "https://aresgroup.tech/",
+      "startDate": "2017-10-01",
+      "endDate": "2018-07-10",
+      "summary": "Built backend web systems and a geographic monitoring tool for enterprise clients.",
+      "highlights": [
+        "Achieved delivery of multiple client web systems, measured by client sign-offs, by developing PHP backends for corporate WordPress sites.",
+        "Achieved real-time geographic monitoring for logistics, measured by operational adoption by Venepost, by building a PHP and Leaflet.js map-based tracking backend."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "UPTECMS",
+      "url": "https://www.instagram.com/uptecms_dgc",
+      "area": "Computer Engineering",
+      "studyType": "Bachelor's Degree",
+      "startDate": "2017-10-08",
+      "endDate": "2024-05-18",
+      "score": "16/20 — Completed while working full-time as a software engineer",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Backend Engineering",
+      "level": "Advanced",
+      "keywords": ["PHP", "Laravel", "Node.js", "Express", "Spring Boot", "Java", "Golang", "REST API", "API Design", "Authentication", "Authorization", "Business Logic", "Microservices", "Transactional Systems", "Enterprise Software"]
+    },
+    {
+      "name": "Databases",
+      "level": "Advanced",
+      "keywords": ["PostgreSQL", "MySQL", "SQL", "Relational Databases", "Database Design", "Data Modeling", "Query Optimization"]
+    },
+    {
+      "name": "Software Architecture",
+      "level": "Advanced",
+      "keywords": ["System Design", "Clean Architecture", "SOLID", "Design Patterns", "MVC", "Modular Architecture", "Scalable Applications", "Technical Leadership", "Code Review"]
+    },
+    {
+      "name": "DevOps & Tooling",
+      "level": "Advanced",
+      "keywords": ["Docker", "Git", "GitHub", "GitLab", "Linux", "CI/CD", "Containers"]
+    },
+    {
+      "name": "Frontend (Supporting)",
+      "level": "Advanced",
+      "keywords": ["JavaScript", "TypeScript", "Vue.js", "React", "Angular", "Next.js", "Nuxt.js"]
+    },
+    {
+      "name": "Development Practices",
+      "level": "Advanced",
+      "keywords": ["Agile", "Scrum", "Code Review", "Unit Testing", "Performance Optimization"]
+    }
+  ],
+  "languages": [
+    { "language": "Spanish", "fluency": "Native" },
+    { "language": "English", "fluency": "Professional Working Proficiency" }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": [
+    {
+      "name": "Corporate ERP (Danube)",
+      "isActive": true,
+      "description": "Enterprise Resource Planning backend covering finance, procurement, tax withholding, and post-sales. Reduced purchase order generation time by 70%.",
+      "highlights": ["Laravel", "PostgreSQL", "REST API", "ERP", "Tax Automation", "70% Process Optimization"],
+      "url": "https://danube.services/"
+    },
+    {
+      "name": "SENIAT Tax Platform",
+      "isActive": true,
+      "description": "REST API backend for tax fine calculation and fiscal query processing, deployed for Venezuela's national tax authority. Handles complex multi-variable fiscal computation.",
+      "highlights": ["Spring Boot", "Java", "REST API", "Government", "Tax Calculation", "Backend"],
+      "url": ""
+    },
+    {
+      "name": "PDVSA SICOT",
+      "isActive": true,
+      "description": "Backend for a quotation system processing 200+ engineering projects/year through APU cost-estimation, digital signatures, and regulatory compliance workflows.",
+      "highlights": ["Laravel", "PHP", "Cost Estimation", "Enterprise Software", "200+ Projects/Year"],
+      "url": ""
+    },
+    {
+      "name": "Paytech CRM",
+      "isActive": true,
+      "description": "Backend CRM and POS monitoring platform with real-time geolocation data processing serving 1,200+ terminals. Reduced incidents by 35%.",
+      "highlights": ["PHP", "Laravel", "MySQL", "CRM", "POS Monitoring", "35% Incident Reduction"],
+      "url": "https://paytechcorp.com/"
+    }
+  ]
+}

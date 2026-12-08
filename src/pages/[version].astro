@@ -1,0 +1,93 @@
+---
+import Layout from "@/layouts/Layout.astro"
+import About from "@/components/sections/About.astro"
+import Education from "@/components/sections/Education.astro"
+import Experience from "@/components/sections/Experience.astro"
+import Hero from "@/components/sections/Hero.astro"
+import Projects from "@/components/sections/Projects.astro"
+import Skills from "@/components/sections/Skills.astro"
+import KeyboardManager from "@/components/KeyboardManager.astro"
+import CVSwitcher from "@/components/CVSwitcher.astro"
+
+type Lang = "en" | "es"
+type Role = "master" | "fullstack" | "backend" | "frontend" | "fintech" | "mobile"
+
+interface CVPageProps {
+  cvData: any
+  lang: Lang
+  role: Role
+}
+
+export async function getStaticPaths() {
+  const [
+    cvEs,
+    cvFullstackEn,
+    cvFullstackEs,
+    cvBackendEn,
+    cvBackendEs,
+    cvFrontendEn,
+    cvFrontendEs,
+    cvFintechEn,
+    cvFintechEs,
+    cvMobileEn,
+    cvMobileEs,
+  ] = await Promise.all([
+    import("../../cv_es.json"),
+    import("../../cv-versions/fullstack/cv_fullstack_saas.json"),
+    import("../../cv-versions/fullstack/cv_fullstack_saas_es.json"),
+    import("../../cv-versions/backend/cv_senior_backend_laravel.json"),
+    import("../../cv-versions/backend/cv_senior_backend_laravel_es.json"),
+    import("../../cv-versions/frontend/cv_senior_frontend_vue_react.json"),
+    import("../../cv-versions/frontend/cv_senior_frontend_vue_react_es.json"),
+    import("../../cv-versions/fintech/cv_fullstack_fintech.json"),
+    import("../../cv-versions/fintech/cv_fullstack_fintech_es.json"),
+    import("../../cv-versions/mobile/cv_mobile_flutter.json"),
+    import("../../cv-versions/mobile/cv_mobile_flutter_es.json"),
+  ])
+
+  return [
+    { params: { version: "es" }, props: { cvData: cvEs.default, lang: "es", role: "master" } },
+    { params: { version: "fullstack" }, props: { cvData: cvFullstackEn.default, lang: "en", role: "fullstack" } },
+    { params: { version: "fullstack-es" }, props: { cvData: cvFullstackEs.default, lang: "es", role: "fullstack" } },
+    { params: { version: "backend" }, props: { cvData: cvBackendEn.default, lang: "en", role: "backend" } },
+    { params: { version: "backend-es" }, props: { cvData: cvBackendEs.default, lang: "es", role: "backend" } },
+    { params: { version: "frontend" }, props: { cvData: cvFrontendEn.default, lang: "en", role: "frontend" } },
+    { params: { version: "frontend-es" }, props: { cvData: cvFrontendEs.default, lang: "es", role: "frontend" } },
+    { params: { version: "fintech" }, props: { cvData: cvFintechEn.default, lang: "en", role: "fintech" } },
+    { params: { version: "fintech-es" }, props: { cvData: cvFintechEs.default, lang: "es", role: "fintech" } },
+    { params: { version: "mobile" }, props: { cvData: cvMobileEn.default, lang: "en", role: "mobile" } },
+    { params: { version: "mobile-es" }, props: { cvData: cvMobileEs.default, lang: "es", role: "mobile" } },
+  ] as { params: { version: string }; props: CVPageProps }[]
+}
+
+const { cvData, lang, role } = Astro.props as CVPageProps
+const { basics, work, education, projects, skills } = cvData
+---
+
+<Layout title={`${basics.name} - ${basics.label}`} basics={basics}>
+  <main>
+    <Hero basics={basics} />
+    <About basics={basics} />
+    <Experience work={work} />
+    <Education education={education} />
+    <Projects projects={projects} />
+    <Skills skills={skills} />
+  </main>
+
+  <KeyboardManager profiles={basics.profiles} />
+  <CVSwitcher lang={lang} role={role} />
+</Layout>
+
+<style>
+  main {
+    padding: 4rem;
+    margin: auto;
+    width: 100%;
+  }
+
+  @media (width <= 700px) {
+    main {
+      padding: 2rem;
+    }
+  }
+</style>

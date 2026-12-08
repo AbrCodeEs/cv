@@ -8,6 +8,7 @@ import Hero from "@/components/sections/Hero.astro"
 import Projects from "@/components/sections/Projects.astro"
 import Skills from "@/components/sections/Skills.astro"
 import KeyboardManager from "@/components/KeyboardManager.astro"
+import CVSwitcher from "@/components/CVSwitcher.astro"
 
 import { basics } from "@cv"
 const { name, label } = basics
@@ -24,6 +25,7 @@ const { name, label } = basics
   </main>
 
   <KeyboardManager />
+  <CVSwitcher lang="en" role="master" />
 </Layout>
 
 <style>

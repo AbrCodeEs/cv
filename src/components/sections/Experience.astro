@@ -1,7 +1,9 @@
 ---
 import Section from "../Section.astro"
+import { work as defaultWork } from "@cv"
 
-import { work } from "@cv"
+interface Props { work?: typeof defaultWork }
+const { work = defaultWork } = Astro.props
 ---
 
 <Section title="Experiencia laboral">
@@ -143,6 +145,20 @@ import { work } from "@cv"
   @media (width <= 700px) {
     time {
       text-align: right;
+    }
+  }
+
+  @media print {
+    ul {
+      gap: 16px;
+    }
+
+    article {
+      break-inside: avoid;
+    }
+
+    ol > li {
+      padding: 2px 0;
     }
   }
 </style>

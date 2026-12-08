@@ -1,0 +1,141 @@
+{
+  "basics": {
+    "name": "Abraham Escalona",
+    "label": "Ingeniero Frontend Senior — Vue.js / React / Next.js",
+    "image": "/me.jpg",
+    "email": "abr.code.es@gmail.com",
+    "phone": "+58 412 905 57 80",
+    "url": "",
+    "summary": "Ingeniero Frontend Senior con más de 8 años desarrollando interfaces empresariales en Vue.js, React, Angular, Next.js y Nuxt.js. Entregué plataformas bancarias, portales gubernamentales y tiendas e-commerce de alto rendimiento para miles de usuarios diarios. Experto en SSR, arquitectura SPA, gestión de estado y entrega design-to-production. Español nativo, inglés profesional. Remoto, UTC-4.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Caracas",
+      "countryCode": "VE",
+      "region": "Venezuela — Trabajo remoto, UTC-4"
+    },
+    "profiles": [
+      { "network": "LinkedIn", "username": "abr-code", "url": "https://www.linkedin.com/in/abr-code" },
+      { "network": "GitHub", "username": "AbrCodeEs", "url": "https://github.com/AbrCodeEs" },
+      { "network": "Portfolio", "username": "Abraham Escalona", "url": "" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Danube C.A",
+      "position": "Ingeniero de Software Full Stack Senior",
+      "url": "https://danube.services/",
+      "startDate": "2020-05-20",
+      "endDate": "2025-01-01",
+      "summary": "Lideré el desarrollo frontend de plataformas empresariales críticas incluyendo un ERP corporativo, un portal tributario gubernamental y una plataforma bancaria de pagos.",
+      "highlights": [
+        "Logré reducir un 70% el tiempo de generación de órdenes de compra, medido por los registros del ERP, desarrollando módulos de interfaz de postventa en Vue.js con gestión de estado reactiva y APIs PostgreSQL.",
+        "Logré entregar interfaces de cara al ciudadano para el SENIAT, medido por el despliegue exitoso en producción utilizado diariamente por sus funcionarios, desarrollando componentes Angular integrados con APIs REST de Spring Boot.",
+        "Logré modernizar completamente la plataforma de pagos del BNC, medido por el lanzamiento exitoso en producción, liderando el desarrollo frontend con Nuxt.js con SSR e integración bancaria en tiempo real.",
+        "Logré entregar UI/UX consistente en seis productos empresariales simultáneamente, medido por lanzamientos sin incidentes de regresión, estableciendo patrones de reutilización de componentes y estándares de arquitectura frontend."
+      ]
+    },
+    {
+      "name": "Paytech C.A",
+      "position": "Desarrollador de Software Senior",
+      "url": "https://paytechcorp.com/",
+      "startDate": "2018-08-01",
+      "endDate": "2020-05-10",
+      "summary": "Desarrollé interfaces frontend para un CRM y plataforma de monitoreo POS en tiempo real para más de 1.200 terminales.",
+      "highlights": [
+        "Logré centralizar la visualización de la infraestructura POS para los equipos de operaciones, medido por la adopción del dashboard de monitoreo, desarrollando una interfaz de geolocalización interactiva en Leaflet.js con actualizaciones en tiempo real.",
+        "Logré completar la presencia digital corporativa de la empresa, medido por el lanzamiento exitoso del sitio institucional, desarrollando la plataforma web de principio a fin."
+      ]
+    },
+    {
+      "name": "PostInt C.A",
+      "position": "Desarrollador de Software",
+      "url": "https://aresgroup.tech/",
+      "startDate": "2017-10-01",
+      "endDate": "2018-07-10",
+      "summary": "Entregué frontends web para clientes corporativos y una interfaz de monitoreo geográfico.",
+      "highlights": [
+        "Logré entregar proyectos web corporativos en tiempo, medido por la aceptación formal del cliente, desarrollando soluciones frontend en WordPress.",
+        "Logré implementar rastreo geográfico en tiempo real para logística, medido por la adopción de Venepost, desarrollando vistas de mapas interactivos en Leaflet.js."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "UPTECMS",
+      "url": "https://www.instagram.com/uptecms_dgc",
+      "area": "Ingeniería en Informática",
+      "studyType": "Ingeniero",
+      "startDate": "2017-10-08",
+      "endDate": "2024-05-18",
+      "score": "16/20 — Completada trabajando tiempo completo como ingeniero de software",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    { "name": "JavaScript", "level": "Avanzado", "category": "Lenguajes", "years": 8, "keywords": ["Frontend"] },
+    { "name": "TypeScript", "level": "Avanzado", "category": "Lenguajes", "years": 3, "keywords": ["Frontend"] },
+    { "name": "Vue", "level": "Avanzado", "category": "Frontend", "years": 5, "keywords": ["JavaScript Framework"] },
+    { "name": "Nuxt.js", "level": "Avanzado", "category": "Frontend", "years": 3, "keywords": ["Vue", "SSR"] },
+    { "name": "React", "level": "Avanzado", "category": "Frontend", "years": 4, "keywords": ["JavaScript Library"] },
+    { "name": "Next.js", "level": "Avanzado", "category": "Frontend", "years": 2, "keywords": ["React", "SSR"] },
+    { "name": "Angular", "level": "Avanzado", "category": "Frontend", "years": 3, "keywords": ["TypeScript"] },
+    { "name": "SvelteKit", "level": "Avanzado", "category": "Frontend", "years": 2, "keywords": ["Svelte"] },
+    { "name": "Astro", "level": "Avanzado", "category": "Frontend", "years": 2, "keywords": ["Static Sites"] },
+    { "name": "Node", "level": "Avanzado", "category": "Backend (Apoyo)", "years": 5, "keywords": ["REST API"] },
+    { "name": "Laravel", "level": "Avanzado", "category": "Backend (Apoyo)", "years": 7, "keywords": ["PHP"] },
+    { "name": "Docker", "level": "Avanzado", "category": "DevOps", "years": 5, "keywords": ["Contenedores"] },
+    { "name": "Git", "level": "Avanzado", "category": "DevOps", "years": 8, "keywords": ["Control de Versiones"] },
+    { "name": "CI/CD", "level": "Avanzado", "category": "DevOps", "years": 3, "keywords": ["GitHub Actions"] },
+    { "name": "Clean Architecture", "level": "Avanzado", "category": "Arquitectura", "keywords": ["SOLID"] },
+    { "name": "Vitest", "level": "Intermedio", "category": "Testing", "keywords": ["Frontend Testing"] },
+    { "name": "Scrum", "level": "Avanzado", "category": "Metodologías", "keywords": ["Agile"] }
+  ],
+  "languages": [
+    { "language": "Spanish", "fluency": "Nativo" },
+    { "language": "English", "fluency": "Competencia Profesional (B2)" }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": [
+    {
+      "name": "Plataforma de Pagos BNC",
+      "isActive": true,
+      "description": "Frontend para plataforma bancaria de pagos con integración de APIs financieras en tiempo real para el Banco Nacional de Crédito.",
+      "highlights": ["Nuxt.js", "Node.js", "Banca", "SSR", "Transacciones en Tiempo Real"],
+      "url": ""
+    },
+    {
+      "name": "ERP Corporativo (Danube)",
+      "isActive": true,
+      "description": "Frontend ERP empresarial con flujos de formularios complejos, grillas de datos e interfaces de procesamiento fiscal. Redujo el tiempo de generación de OC en un 70%.",
+      "highlights": ["Vue.js", "JavaScript", "ERP", "Gestión de Estado", "+70%"],
+      "url": "https://danube.services/"
+    },
+    {
+      "name": "Histori Studio",
+      "isActive": true,
+      "description": "Frontend SaaS para gestión de estudios de tatuajes: agenda de citas, CRM de clientes y dashboard de ventas.",
+      "highlights": ["Next.js", "TypeScript", "React", "CRM", "Agenda"],
+      "url": ""
+    },
+    {
+      "name": "Intercacao",
+      "isActive": true,
+      "description": "Storefront e-commerce headless con mejora del 200%+ en rendimiento mediante renderizado estático.",
+      "highlights": ["Astro", "Strapi", "Headless CMS", "E-commerce", "SEO", "+200% Performance"],
+      "url": ""
+    },
+    {
+      "name": "Portal SENIAT",
+      "isActive": true,
+      "description": "Frontend Angular para el ente recaudador nacional venezolano, gestionando consultas de contribuyentes y cálculos de multas.",
+      "highlights": ["Angular", "TypeScript", "Gobierno", "Integración REST", "UI Compleja"],
+      "url": ""
+    }
+  ]
+}

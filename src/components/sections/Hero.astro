@@ -1,5 +1,5 @@
 ---
-import { basics } from "@cv"
+import { basics as defaultBasics } from "@cv"
 import Section from "@/components/Section.astro"
 import Mail from "@/icons/Mail.astro"
 import Phone from "@/icons/Phone.astro"
@@ -9,7 +9,10 @@ import GitHub from "@/icons/GitHub.astro"
 import WorldMap from "@/icons/WorldMap.astro"
 import type { SocialIcon } from "@/types"
 
-const { name, label, image, location, profiles, phone, email } = basics
+interface Props { basics?: typeof defaultBasics }
+const { basics = defaultBasics } = Astro.props
+
+const { name, label, image, location, profiles, phone, email } = basics as any
 const { city, region } = location
 
 const SOCIAL_ICONS: SocialIcon = {
@@ -18,7 +21,7 @@ const SOCIAL_ICONS: SocialIcon = {
   X,
 }
 
-const linkedInfo = profiles.find(({ network }) => network === "LinkedIn")
+const linkedInfo = profiles.find(({ network }: any) => network === "LinkedIn")
 // @ts-ignore
 const linkedUrl = linkedInfo?.url || "" 
 
@@ -63,7 +66,7 @@ const printInfo = [email, phone, linkedUrl].filter(Boolean).join(" • ")
           )
         }
         {
-          profiles.map(({ network, url }) => {
+          profiles.filter(({ url }: any) => url).map(({ network, url }: any) => {
             const Icon = SOCIAL_ICONS[network]
 
             return (

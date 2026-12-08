@@ -1,0 +1,138 @@
+{
+  "basics": {
+    "name": "Abraham Escalona",
+    "label": "Ingeniero Full Stack Senior — Fintech y Banca",
+    "image": "/me.jpg",
+    "email": "abr.code.es@gmail.com",
+    "phone": "+58 412 905 57 80",
+    "url": "",
+    "summary": "Ingeniero Full Stack con más de 8 años especializándome en plataformas fintech y bancarias: procesamiento de pagos, gestión de infraestructura POS y APIs REST transaccionales. Reduje los incidentes del sistema en un 35% en más de 1.200 terminales POS activos mediante monitoreo automatizado en tiempo real. Entregué la plataforma de pagos en producción del Banco Nacional de Crédito y sistemas fiscales críticos para el SENIAT. Español nativo, inglés profesional. Remoto, UTC-4.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Caracas",
+      "countryCode": "VE",
+      "region": "Venezuela — Trabajo remoto, UTC-4"
+    },
+    "profiles": [
+      { "network": "LinkedIn", "username": "abr-code", "url": "https://www.linkedin.com/in/abr-code" },
+      { "network": "GitHub", "username": "AbrCodeEs", "url": "https://github.com/AbrCodeEs" },
+      { "network": "Portfolio", "username": "Abraham Escalona", "url": "" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Danube C.A",
+      "position": "Ingeniero de Software Full Stack Senior",
+      "url": "https://danube.services/",
+      "startDate": "2020-05-20",
+      "endDate": "2025-01-01",
+      "summary": "Entregué sistemas empresariales con componente fintech incluyendo una plataforma bancaria de pagos, APIs fiscales para el ente recaudador nacional y módulos financieros en un ERP corporativo.",
+      "highlights": [
+        "Logré modernizar completamente la plataforma de pagos del BNC, medido por el lanzamiento exitoso en producción sirviendo a clientes activos del banco, liderando el desarrollo con Nuxt.js e integrando APIs bancarias en tiempo real.",
+        "Logré automatizar el cálculo de multas tributarias para el SENIAT, medido por el despliegue exitoso en producción utilizado diariamente, desarrollando servicios REST transaccionales con Spring Boot.",
+        "Logré eliminar los pasos manuales en el procesamiento de retenciones fiscales sobre facturas, medido por la eliminación total de cálculos manuales en el ERP, desarrollando un módulo de retención fiscal automatizado en Laravel.",
+        "Logré reducir un 70% el tiempo de procesamiento de documentos financieros, medido por los registros operativos del ERP, desarrollando módulos de finanzas y compras en Laravel y PostgreSQL.",
+        "Logré mantener la operación continua de seis plataformas financieras empresariales durante más de 4 años, medido por la continuidad ininterrumpida en producción, aplicando arquitectura modular y entrega incremental."
+      ]
+    },
+    {
+      "name": "Paytech C.A",
+      "position": "Desarrollador de Software Senior",
+      "url": "https://paytechcorp.com/",
+      "startDate": "2018-08-01",
+      "endDate": "2020-05-10",
+      "summary": "Construí sistemas backend e infraestructura de monitoreo para una empresa fintech que gestiona más de 1.200 terminales POS activos y operaciones CRM empresariales.",
+      "highlights": [
+        "Logré reducir un 35% las incidencias recurrentes en terminales POS, medido por el volumen de tickets de soporte durante 6 meses, implementando detección automática de fallas en tiempo real en más de 1.200 terminales.",
+        "Logré centralizar la visibilidad de la infraestructura POS distribuida para operaciones y soporte, medido por la reducción del tiempo de diagnóstico, desarrollando una plataforma de monitoreo en tiempo real con geolocalización e integración REST.",
+        "Logré mejorar el rendimiento operativo de los equipos comerciales, medido por la adopción del CRM en todas las unidades de negocio, entregando nuevos módulos en PHP y MySQL."
+      ]
+    },
+    {
+      "name": "PostInt C.A",
+      "position": "Desarrollador de Software",
+      "url": "https://aresgroup.tech/",
+      "startDate": "2017-10-01",
+      "endDate": "2018-07-10",
+      "summary": "Desarrollé sistemas web y herramientas de monitoreo para clientes empresariales, construyendo habilidades fundamentales en backend e integración de sistemas.",
+      "highlights": [
+        "Logré implementar monitoreo geográfico en tiempo real para operaciones logísticas, medido por la adopción de Venepost, desarrollando una plataforma de rastreo en PHP y Leaflet.js.",
+        "Logré entregar múltiples proyectos web para clientes corporativos, medido por la aceptación formal del cliente, desarrollando backends PHP y frontends WordPress."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "UPTECMS",
+      "url": "https://www.instagram.com/uptecms_dgc",
+      "area": "Ingeniería en Informática",
+      "studyType": "Ingeniero",
+      "startDate": "2017-10-08",
+      "endDate": "2024-05-18",
+      "score": "16/20 — Completada trabajando tiempo completo como ingeniero de software",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    { "name": "PHP", "level": "Avanzado", "category": "Lenguajes", "years": 7, "keywords": ["Backend"] },
+    { "name": "JavaScript", "level": "Avanzado", "category": "Lenguajes", "years": 8, "keywords": ["Frontend", "Backend"] },
+    { "name": "TypeScript", "level": "Avanzado", "category": "Lenguajes", "years": 3, "keywords": ["Frontend"] },
+    { "name": "Java", "level": "Avanzado", "category": "Lenguajes", "years": 3, "keywords": ["Spring Boot"] },
+    { "name": "Laravel", "level": "Avanzado", "category": "Backend", "years": 7, "keywords": ["PHP Framework"] },
+    { "name": "Node", "level": "Avanzado", "category": "Backend", "years": 5, "keywords": ["REST API"] },
+    { "name": "Spring Boot", "level": "Avanzado", "category": "Backend", "years": 3, "keywords": ["Java", "REST API"] },
+    { "name": "Vue", "level": "Avanzado", "category": "Frontend", "years": 5, "keywords": ["JavaScript Framework"] },
+    { "name": "Nuxt.js", "level": "Avanzado", "category": "Frontend", "years": 3, "keywords": ["SSR", "Banca"] },
+    { "name": "React", "level": "Avanzado", "category": "Frontend", "years": 4, "keywords": ["JavaScript Library"] },
+    { "name": "Angular", "level": "Avanzado", "category": "Frontend", "years": 3, "keywords": ["TypeScript"] },
+    { "name": "PostgreSQL", "level": "Avanzado", "category": "Bases de Datos", "years": 5, "keywords": ["SQL"] },
+    { "name": "MySQL", "level": "Avanzado", "category": "Bases de Datos", "years": 7, "keywords": ["SQL"] },
+    { "name": "Docker", "level": "Avanzado", "category": "DevOps", "years": 5, "keywords": ["Contenedores"] },
+    { "name": "Git", "level": "Avanzado", "category": "DevOps", "years": 8, "keywords": ["Control de Versiones"] },
+    { "name": "CI/CD", "level": "Avanzado", "category": "DevOps", "years": 3, "keywords": ["GitHub Actions"] },
+    { "name": "REST APIs", "level": "Avanzado", "category": "Arquitectura", "years": 7, "keywords": ["Sistemas Transaccionales"] },
+    { "name": "Clean Architecture", "level": "Avanzado", "category": "Arquitectura", "keywords": ["SOLID"] },
+    { "name": "Scrum", "level": "Avanzado", "category": "Metodologías", "keywords": ["Agile"] }
+  ],
+  "languages": [
+    { "language": "Spanish", "fluency": "Nativo" },
+    { "language": "English", "fluency": "Competencia Profesional (B2)" }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": [
+    {
+      "name": "Plataforma de Pagos BNC",
+      "isActive": true,
+      "description": "Plataforma bancaria en producción para procesamiento de pagos de servicios con APIs financieras integradas del Banco Nacional de Crédito.",
+      "highlights": ["Nuxt.js", "Node.js", "Banca", "Servicios Financieros", "Tiempo Real"],
+      "url": ""
+    },
+    {
+      "name": "Plataforma Tributaria SENIAT",
+      "isActive": true,
+      "description": "Backend de APIs REST transaccionales para cálculo de multas tributarias, en producción para el ente recaudador nacional venezolano.",
+      "highlights": ["Spring Boot", "Java", "REST API", "Gobierno", "Cálculo Fiscal Transaccional"],
+      "url": ""
+    },
+    {
+      "name": "ERP Corporativo (Danube)",
+      "isActive": true,
+      "description": "Plataforma ERP con módulos de finanzas, compras y retención fiscal. Redujo el tiempo de procesamiento de órdenes de compra en un 70%.",
+      "highlights": ["Laravel", "Vue.js", "PostgreSQL", "Automatización Fiscal", "+70%"],
+      "url": "https://danube.services/"
+    },
+    {
+      "name": "CRM Paytech",
+      "isActive": true,
+      "description": "CRM y plataforma de monitoreo POS con rastreo geolocalizado para más de 1.200 terminales activos. Redujo incidencias en un 35%.",
+      "highlights": ["PHP", "Laravel", "CRM", "Monitoreo POS", "-35% Incidencias"],
+      "url": "https://paytechcorp.com/"
+    }
+  ]
+}

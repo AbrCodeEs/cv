@@ -1,0 +1,145 @@
+{
+  "basics": {
+    "name": "Abraham Escalona",
+    "label": "Ingeniero de Software Full Stack Senior",
+    "image": "/me.jpg",
+    "email": "abr.code.es@gmail.com",
+    "phone": "+58 412 905 57 80",
+    "url": "",
+    "summary": "Ingeniero de Software Full Stack Senior con más de 8 años desarrollando sistemas empresariales escalables para sectores de fintech, gobierno y e-commerce. Reduje la carga operativa entre un 35% y un 70% mediante arquitectura backend, diseño de APIs REST y entrega frontend moderna. Stack: PHP/Laravel, Node.js, Vue.js, React, Angular, PostgreSQL, Docker. Español nativo, inglés profesional. Disponible para trabajo remoto global.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Caracas",
+      "countryCode": "VE",
+      "region": "Venezuela — Trabajo remoto, UTC-4"
+    },
+    "profiles": [
+      { "network": "LinkedIn", "username": "abr-code", "url": "https://www.linkedin.com/in/abr-code" },
+      { "network": "GitHub", "username": "AbrCodeEs", "url": "https://github.com/AbrCodeEs" },
+      { "network": "Portfolio", "username": "Abraham Escalona", "url": "" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Danube C.A",
+      "position": "Ingeniero de Software Full Stack Senior",
+      "url": "https://danube.services/",
+      "startDate": "2020-05-20",
+      "endDate": "2025-01-01",
+      "summary": "Lideré el desarrollo full stack de sistemas empresariales críticos para organismos gubernamentales y empresas privadas, diseñando módulos ERP, APIs REST y plataformas transaccionales.",
+      "highlights": [
+        "Logré reducir un 70% el tiempo de generación de órdenes de compra, medido por los registros operativos del ERP, desarrollando módulos de postventa con Laravel, Vue.js y PostgreSQL.",
+        "Logré automatizar el cálculo de multas tributarias para el SENIAT, medido por el despliegue exitoso en producción utilizado diariamente por sus funcionarios, desarrollando servicios REST con Spring Boot y Angular.",
+        "Logré gestionar el cumplimiento normativo en más de 200 proyectos de ingeniería al año, medido por la adopción total del sistema SICOT dentro de PDVSA, desarrollando flujos de estimación de costos APU con Laravel y Vue.js.",
+        "Logré modernizar completamente la plataforma de pagos del BNC, medido por el lanzamiento exitoso en producción, liderando el desarrollo con Nuxt.js e integrando APIs bancarias.",
+        "Logré mantener la operación continua de seis plataformas empresariales críticas durante más de 4 años, medido por la continuidad ininterrumpida en producción, aplicando arquitectura modular y entrega incremental."
+      ]
+    },
+    {
+      "name": "Paytech C.A",
+      "position": "Desarrollador de Software Senior",
+      "url": "https://paytechcorp.com/",
+      "startDate": "2018-08-01",
+      "endDate": "2020-05-10",
+      "summary": "Construí y mantuve un CRM y plataforma de monitoreo de infraestructura para más de 1.200 terminales POS, reduciendo incidencias mediante automatización en tiempo real.",
+      "highlights": [
+        "Logré reducir un 35% las incidencias en terminales POS, medido por el volumen de tickets de soporte durante 6 meses, implementando detección automática de fallas en tiempo real en más de 1.200 terminales.",
+        "Logré centralizar la visibilidad de la infraestructura POS distribuida, medido por la reducción del tiempo de diagnóstico, desarrollando una plataforma de monitoreo con geolocalización y Leaflet.js.",
+        "Logré mejorar el rendimiento operativo del equipo comercial, medido por la adopción del CRM en todas las unidades de negocio, entregando nuevos módulos en PHP y MySQL."
+      ]
+    },
+    {
+      "name": "PostInt C.A",
+      "position": "Desarrollador de Software",
+      "url": "https://aresgroup.tech/",
+      "startDate": "2017-10-01",
+      "endDate": "2018-07-10",
+      "summary": "Desarrollé soluciones web corporativas, plataformas educativas y sistemas de monitoreo geográfico.",
+      "highlights": [
+        "Logré entregar múltiples proyectos web corporativos en tiempo, medido por la aceptación formal del cliente, desarrollando soluciones en WordPress.",
+        "Logré desplegar una plataforma de educación en línea operativa, medido por la disponibilidad para estudiantes inscritos, configurando Moodle para el cliente Tetra.",
+        "Logré digitalizar el monitoreo geográfico de operaciones logísticas, medido por la adopción del sistema por Venepost, desarrollando mapas interactivos en PHP y Leaflet.js."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "UPTECMS",
+      "url": "https://www.instagram.com/uptecms_dgc",
+      "area": "Ingeniería en Informática",
+      "studyType": "Ingeniero",
+      "startDate": "2017-10-08",
+      "endDate": "2024-05-18",
+      "score": "16/20 — Completada trabajando tiempo completo como ingeniero de software",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    { "name": "PHP", "level": "Avanzado", "category": "Lenguajes", "years": 7, "keywords": ["Backend"] },
+    { "name": "JavaScript", "level": "Avanzado", "category": "Lenguajes", "years": 8, "keywords": ["Frontend", "Backend"] },
+    { "name": "TypeScript", "level": "Avanzado", "category": "Lenguajes", "years": 3, "keywords": ["Frontend", "Backend"] },
+    { "name": "Laravel", "level": "Avanzado", "category": "Backend", "years": 7, "keywords": ["PHP Framework"] },
+    { "name": "Node", "level": "Avanzado", "category": "Backend", "years": 5, "keywords": ["REST API"] },
+    { "name": "Vue", "level": "Avanzado", "category": "Frontend", "years": 5, "keywords": ["JavaScript Framework"] },
+    { "name": "Nuxt.js", "level": "Avanzado", "category": "Frontend", "years": 3, "keywords": ["SSR"] },
+    { "name": "React", "level": "Avanzado", "category": "Frontend", "years": 4, "keywords": ["JavaScript Library"] },
+    { "name": "Next.js", "level": "Avanzado", "category": "Frontend", "years": 2, "keywords": ["SSR"] },
+    { "name": "Angular", "level": "Avanzado", "category": "Frontend", "years": 3, "keywords": ["TypeScript"] },
+    { "name": "PostgreSQL", "level": "Avanzado", "category": "Bases de Datos", "years": 5, "keywords": ["SQL"] },
+    { "name": "MySQL", "level": "Avanzado", "category": "Bases de Datos", "years": 7, "keywords": ["SQL"] },
+    { "name": "Docker", "level": "Avanzado", "category": "DevOps", "years": 5, "keywords": ["Contenedores"] },
+    { "name": "Git", "level": "Avanzado", "category": "DevOps", "years": 8, "keywords": ["Control de Versiones"] },
+    { "name": "CI/CD", "level": "Avanzado", "category": "DevOps", "years": 3, "keywords": ["GitHub Actions"] },
+    { "name": "Clean Architecture", "level": "Avanzado", "category": "Arquitectura", "keywords": ["SOLID"] },
+    { "name": "REST APIs", "level": "Avanzado", "category": "Arquitectura", "years": 7, "keywords": ["API Design"] },
+    { "name": "Scrum", "level": "Avanzado", "category": "Metodologías", "keywords": ["Agile"] }
+  ],
+  "languages": [
+    { "language": "Spanish", "fluency": "Nativo" },
+    { "language": "English", "fluency": "Competencia Profesional (B2)" }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": [
+    {
+      "name": "ERP Corporativo (Danube)",
+      "isActive": true,
+      "description": "Plataforma ERP empresarial con módulos de finanzas, compras, retención fiscal y postventa. Redujo el tiempo de procesamiento de órdenes de compra en un 70%.",
+      "highlights": ["Laravel", "Vue.js", "PostgreSQL", "ERP", "REST API", "+70% Optimización"],
+      "url": "https://danube.services/"
+    },
+    {
+      "name": "PDVSA SICOT",
+      "isActive": true,
+      "description": "Sistema de cotización que gestiona más de 200 proyectos de ingeniería anuales mediante estimación de costos APU y firma digital bajo normativa nacional.",
+      "highlights": ["Laravel", "Vue.js", "Estimación de Costos", "+200 Proyectos/Año"],
+      "url": ""
+    },
+    {
+      "name": "Plataforma de Pagos BNC",
+      "isActive": true,
+      "description": "Frontend para plataforma bancaria de pagos con integración de APIs financieras para el Banco Nacional de Crédito.",
+      "highlights": ["Nuxt.js", "Node.js", "Banca", "Transacciones en Tiempo Real"],
+      "url": ""
+    },
+    {
+      "name": "Histori Studio",
+      "isActive": true,
+      "description": "Plataforma SaaS de gestión empresarial para estudios de tatuajes: agenda, CRM, ventas y automatización de correos.",
+      "highlights": ["Next.js", "TypeScript", "CRM", "Automatización"],
+      "url": ""
+    },
+    {
+      "name": "Intercacao",
+      "isActive": true,
+      "description": "E-commerce headless para la chocolatería más grande de Venezuela. Mejora del 200%+ en rendimiento.",
+      "highlights": ["Astro", "Strapi", "Headless CMS", "E-commerce", "+200% Performance"],
+      "url": ""
+    }
+  ]
+}

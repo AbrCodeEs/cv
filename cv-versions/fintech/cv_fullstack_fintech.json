@@ -1,0 +1,161 @@
+{
+  "basics": {
+    "name": "Abraham Escalona",
+    "label": "Senior Full Stack Engineer — Fintech & Banking",
+    "image": "/me.jpg",
+    "email": "abr.code.es@gmail.com",
+    "phone": "+58 412 905 57 80",
+    "url": "",
+    "summary": "Full Stack Engineer with 8+ years specializing in fintech and banking platforms: payment processing, POS infrastructure management, and transactional REST APIs. Reduced system incidents by 35% across 1,200+ active POS terminals through real-time automated monitoring. Delivered a live banking payment platform for Banco Nacional de Crédito and enterprise fiscal systems for Venezuela's tax authority. Fluent in Spanish and English. Remote-ready, UTC-4.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Caracas",
+      "countryCode": "VE",
+      "region": "Venezuela — Remote-ready, UTC-4"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "abr-code",
+        "url": "https://www.linkedin.com/in/abr-code"
+      },
+      {
+        "network": "GitHub",
+        "username": "AbrCodeEs",
+        "url": "https://github.com/AbrCodeEs"
+      },
+      {
+        "network": "Portfolio",
+        "username": "Abraham Escalona",
+        "url": ""
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Danube C.A",
+      "position": "Senior Full Stack Software Engineer",
+      "url": "https://danube.services/",
+      "startDate": "2020-05-20",
+      "endDate": "2025-01-01",
+      "summary": "Delivered fintech-adjacent enterprise systems including a banking payment platform, fiscal automation APIs for a national tax authority, and financial modules within a corporate ERP.",
+      "highlights": [
+        "Achieved complete modernization of the BNC banking payment platform, measured by production launch serving active customers across Venezuela, by leading Nuxt.js frontend development with real-time banking API integration.",
+        "Achieved full automation of tax fine calculation and fiscal processing for Venezuela's national tax authority, measured by daily production use by SENIAT officers, by building transactional REST services with Spring Boot.",
+        "Achieved zero-manual-step tax withholding processing on invoices, measured by elimination of manual steps in the ERP billing cycle, by developing an automated fiscal retention module in Laravel.",
+        "Achieved a 70% reduction in financial document processing time, measured by ERP operational logs, by engineering post-sales and procurement modules in Laravel and PostgreSQL.",
+        "Achieved sustained uptime of six enterprise financial platforms over 4+ years, measured by uninterrupted production operation, by applying modular architecture and incremental delivery."
+      ]
+    },
+    {
+      "name": "Paytech C.A",
+      "position": "Senior Software Developer",
+      "url": "https://paytechcorp.com/",
+      "startDate": "2018-08-01",
+      "endDate": "2020-05-10",
+      "summary": "Built backend systems and monitoring infrastructure for a fintech company managing 1,200+ active POS terminals and enterprise CRM operations.",
+      "highlights": [
+        "Achieved a 35% reduction in recurring POS terminal incidents, measured by internal support ticket volume over 6 months, by implementing real-time automated fault detection and validation across 1,200+ endpoints.",
+        "Achieved centralized visibility of distributed POS infrastructure for operations and support teams, measured by diagnostic time reduction, by building a real-time monitoring platform with geolocation data and REST API integration.",
+        "Achieved CRM operational improvements for enterprise sales teams, measured by adoption across business units, by delivering new feature modules in PHP and MySQL."
+      ]
+    },
+    {
+      "name": "PostInt C.A",
+      "position": "Software Developer",
+      "url": "https://aresgroup.tech/",
+      "startDate": "2017-10-01",
+      "endDate": "2018-07-10",
+      "summary": "Developed web and monitoring systems for enterprise clients, building foundational skills in backend and system integration.",
+      "highlights": [
+        "Achieved real-time geographic monitoring for logistics operations, measured by Venepost's adoption, by building a PHP and Leaflet.js tracking platform.",
+        "Achieved on-time delivery of client web projects, measured by client sign-offs, by developing PHP backends and WordPress front-ends."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "UPTECMS",
+      "url": "https://www.instagram.com/uptecms_dgc",
+      "area": "Computer Engineering",
+      "studyType": "Bachelor's Degree",
+      "startDate": "2017-10-08",
+      "endDate": "2024-05-18",
+      "score": "16/20 — Completed while working full-time as a software engineer",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Backend Engineering",
+      "level": "Advanced",
+      "keywords": ["PHP", "Laravel", "Node.js", "Spring Boot", "Java", "REST API", "Transactional Systems", "API Design", "Authentication", "Authorization", "Business Logic"]
+    },
+    {
+      "name": "Fintech & Payments",
+      "level": "Advanced",
+      "keywords": ["Payment Processing", "Banking API Integration", "POS Monitoring", "Fiscal Systems", "Tax Automation", "Real-Time Validation", "CRM", "Financial Services", "Compliance"]
+    },
+    {
+      "name": "Frontend Engineering",
+      "level": "Advanced",
+      "keywords": ["JavaScript", "TypeScript", "Vue.js", "Nuxt.js", "React", "Angular", "SSR", "SPA", "Responsive Design", "Banking UI"]
+    },
+    {
+      "name": "Databases",
+      "level": "Advanced",
+      "keywords": ["PostgreSQL", "MySQL", "SQL", "Database Design", "Data Modeling", "Query Optimization"]
+    },
+    {
+      "name": "Software Architecture",
+      "level": "Advanced",
+      "keywords": ["System Design", "Clean Architecture", "SOLID", "Scalable Applications", "Technical Leadership", "Code Review"]
+    },
+    {
+      "name": "DevOps & Tooling",
+      "level": "Advanced",
+      "keywords": ["Docker", "Git", "Linux", "CI/CD", "Containers"]
+    }
+  ],
+  "languages": [
+    { "language": "Spanish", "fluency": "Native" },
+    { "language": "English", "fluency": "Professional Working Proficiency" }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": [
+    {
+      "name": "BNC Payment Platform",
+      "isActive": true,
+      "description": "Frontend development for a live banking payment platform processing utility transactions through integrated financial APIs for Banco Nacional de Crédito.",
+      "highlights": ["Nuxt.js", "Node.js", "Banking", "Financial Services", "Real-Time Transactions", "Responsive UI"],
+      "url": ""
+    },
+    {
+      "name": "SENIAT Tax Platform",
+      "isActive": true,
+      "description": "Transactional REST API backend for tax fine calculation and fiscal query processing, deployed in production for Venezuela's national tax authority (SENIAT).",
+      "highlights": ["Spring Boot", "Java", "REST API", "Government", "Tax Calculation", "Transactional Systems"],
+      "url": ""
+    },
+    {
+      "name": "Corporate ERP (Danube)",
+      "isActive": true,
+      "description": "ERP platform with finance, procurement, tax withholding, and post-sales modules. Reduced purchase order processing time by 70%.",
+      "highlights": ["Laravel", "Vue.js", "PostgreSQL", "ERP", "Tax Automation", "70% Process Optimization"],
+      "url": "https://danube.services/"
+    },
+    {
+      "name": "Paytech CRM",
+      "isActive": true,
+      "description": "CRM and POS monitoring platform serving 1,200+ active terminals with real-time geolocation tracking. Reduced incidents by 35%.",
+      "highlights": ["PHP", "Laravel", "CRM", "POS Monitoring", "Real-Time", "35% Incident Reduction"],
+      "url": "https://paytechcorp.com/"
+    }
+  ]
+}

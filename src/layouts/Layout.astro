@@ -1,13 +1,13 @@
 ---
-import { basics } from "@cv"
+import { basics as defaultBasics } from "@cv"
 
 interface Props {
   title: string
+  basics?: typeof defaultBasics
 }
 
-const { title } = Astro.props
-
-const { image, summary, url } = basics
+const { title, basics = defaultBasics } = Astro.props
+const { image, summary, url } = basics as any
 ---
 
 <!doctype html>
@@ -130,6 +130,19 @@ const { image, summary, url } = basics
 
     article {
       break-inside: avoid;
+    }
+
+    #projects-section {
+      display: none !important;
+    }
+
+    main {
+      padding: 1rem 2.5rem !important;
+    }
+
+    section {
+      margin-bottom: 20px !important;
+      max-width: 100% !important;
     }
   }
 </style>

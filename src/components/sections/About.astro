@@ -1,7 +1,9 @@
 ---
 import Section from "../Section.astro"
+import { basics as defaultBasics } from "@cv"
 
-import { basics } from "@cv"
+interface Props { basics?: typeof defaultBasics }
+const { basics = defaultBasics } = Astro.props
 const { summary } = basics
 ---
 

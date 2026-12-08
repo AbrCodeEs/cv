@@ -1,0 +1,161 @@
+{
+  "basics": {
+    "name": "Abraham Escalona",
+    "label": "Senior Frontend Engineer — Vue.js / React / Next.js",
+    "image": "/me.jpg",
+    "email": "abr.code.es@gmail.com",
+    "phone": "+58 412 905 57 80",
+    "url": "",
+    "summary": "Senior Frontend Engineer with 8+ years engineering enterprise UIs in Vue.js, React, Angular, Next.js, and Nuxt.js. Delivered banking platforms, government portals, and high-performance e-commerce storefronts serving thousands of daily users. Expert in SSR, SPA architecture, state management, and design-to-production delivery. Fluent in Spanish and English. Remote-ready, UTC-4.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Caracas",
+      "countryCode": "VE",
+      "region": "Venezuela — Remote-ready, UTC-4"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "abr-code",
+        "url": "https://www.linkedin.com/in/abr-code"
+      },
+      {
+        "network": "GitHub",
+        "username": "AbrCodeEs",
+        "url": "https://github.com/AbrCodeEs"
+      },
+      {
+        "network": "Portfolio",
+        "username": "Abraham Escalona",
+        "url": ""
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Danube C.A",
+      "position": "Senior Full Stack Software Engineer",
+      "url": "https://danube.services/",
+      "startDate": "2020-05-20",
+      "endDate": "2025-01-01",
+      "summary": "Led frontend development of mission-critical enterprise platforms including a corporate ERP, a government tax portal, and a national banking payment platform.",
+      "highlights": [
+        "Achieved a 70% reduction in purchase order generation time, measured by ERP operational logs, by engineering post-sales UI modules in Vue.js with reactive state management and PostgreSQL-backed APIs.",
+        "Achieved seamless taxpayer-facing interfaces for Venezuela's national tax authority, measured by production deployment used by SENIAT staff daily, by delivering Angular frontend components integrated with Spring Boot REST APIs.",
+        "Achieved complete modernization of the BNC banking payment platform, measured by production launch serving active bank customers, by leading Nuxt.js frontend development with SSR and real-time banking API integration.",
+        "Achieved consistent UI/UX delivery across six enterprise products simultaneously, measured by product launches with zero regression incidents, by establishing component reuse patterns and frontend architecture standards."
+      ]
+    },
+    {
+      "name": "Paytech C.A",
+      "position": "Senior Software Developer",
+      "url": "https://paytechcorp.com/",
+      "startDate": "2018-08-01",
+      "endDate": "2020-05-10",
+      "summary": "Built frontend interfaces for a CRM and real-time POS monitoring platform serving 1,200+ terminals.",
+      "highlights": [
+        "Achieved centralized POS infrastructure visualization for operations teams, measured by adoption of the monitoring dashboard, by building an interactive Leaflet.js geolocation UI with real-time data updates.",
+        "Achieved full corporate web presence, measured by the successful public launch of the company site, by developing the Paytech institutional platform from design to production."
+      ]
+    },
+    {
+      "name": "PostInt C.A",
+      "position": "Software Developer",
+      "url": "https://aresgroup.tech/",
+      "startDate": "2017-10-01",
+      "endDate": "2018-07-10",
+      "summary": "Delivered client web frontends and a geographic monitoring UI for enterprise clients.",
+      "highlights": [
+        "Achieved on-time delivery of corporate web projects, measured by client sign-offs, by developing custom frontend solutions on WordPress.",
+        "Achieved real-time geographic tracking UI for logistics, measured by Venepost's adoption of the system, by building interactive map views in Leaflet.js."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "UPTECMS",
+      "url": "https://www.instagram.com/uptecms_dgc",
+      "area": "Computer Engineering",
+      "studyType": "Bachelor's Degree",
+      "startDate": "2017-10-08",
+      "endDate": "2024-05-18",
+      "score": "16/20 — Completed while working full-time as a software engineer",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Frontend Engineering",
+      "level": "Advanced",
+      "keywords": ["JavaScript", "TypeScript", "Vue.js", "React", "Angular", "Svelte", "Next.js", "Nuxt.js", "SvelteKit", "Astro", "Responsive Design", "SPA", "SSR", "SSG", "State Management", "Performance Optimization", "Component Architecture"]
+    },
+    {
+      "name": "Software Architecture",
+      "level": "Advanced",
+      "keywords": ["System Design", "Clean Architecture", "SOLID", "Design Patterns", "Modular Architecture", "Technical Leadership", "Code Review"]
+    },
+    {
+      "name": "Backend (Supporting)",
+      "level": "Advanced",
+      "keywords": ["PHP", "Laravel", "Node.js", "Express", "Spring Boot", "REST API"]
+    },
+    {
+      "name": "DevOps & Tooling",
+      "level": "Advanced",
+      "keywords": ["Docker", "Git", "GitHub", "GitLab", "Linux", "CI/CD"]
+    },
+    {
+      "name": "Development Practices",
+      "level": "Advanced",
+      "keywords": ["Agile", "Scrum", "Code Review", "Unit Testing", "Performance Optimization"]
+    }
+  ],
+  "languages": [
+    { "language": "Spanish", "fluency": "Native" },
+    { "language": "English", "fluency": "Professional Working Proficiency" }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": [
+    {
+      "name": "BNC Payment Platform",
+      "isActive": true,
+      "description": "Frontend for a banking payment platform processing utility payments through integrated financial APIs for Banco Nacional de Crédito.",
+      "highlights": ["Nuxt.js", "Node.js", "Banking", "SSR", "Financial Services", "Responsive UI", "Real-Time Transactions"],
+      "url": ""
+    },
+    {
+      "name": "Corporate ERP (Danube)",
+      "isActive": true,
+      "description": "Enterprise ERP frontend with complex form flows, data grids, and fiscal processing UIs. Reduced purchase order generation time by 70%.",
+      "highlights": ["Vue.js", "JavaScript", "ERP", "Complex Forms", "State Management", "70% Process Optimization"],
+      "url": "https://danube.services/"
+    },
+    {
+      "name": "Histori Studio",
+      "isActive": true,
+      "description": "SaaS frontend for tattoo studio management: appointment scheduling, client CRM, and sales dashboard.",
+      "highlights": ["Next.js", "TypeScript", "React", "CRM", "Scheduling", "Business Management"],
+      "url": ""
+    },
+    {
+      "name": "Intercacao",
+      "isActive": true,
+      "description": "Headless e-commerce storefront with 200%+ performance improvement using static-first rendering.",
+      "highlights": ["Astro", "Strapi", "Headless CMS", "E-commerce", "SEO", "200% Performance Gain"],
+      "url": ""
+    },
+    {
+      "name": "SENIAT Tax Platform",
+      "isActive": true,
+      "description": "Angular frontend for Venezuela's national tax authority handling taxpayer queries and fine calculations.",
+      "highlights": ["Angular", "TypeScript", "Government", "REST API Integration", "Complex UI"],
+      "url": ""
+    }
+  ]
+}

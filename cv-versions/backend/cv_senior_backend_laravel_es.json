@@ -1,0 +1,139 @@
+{
+  "basics": {
+    "name": "Abraham Escalona",
+    "label": "Ingeniero Backend Senior — PHP / Laravel / Node.js",
+    "image": "/me.jpg",
+    "email": "abr.code.es@gmail.com",
+    "phone": "+58 412 905 57 80",
+    "url": "",
+    "summary": "Ingeniero Backend Senior con más de 8 años diseñando APIs REST de alto rendimiento, módulos ERP y sistemas transaccionales en PHP/Laravel, Node.js, Spring Boot y Golang. Entregué infraestructura de misión crítica para organismos gubernamentales nacionales y clientes empresariales que gestionan más de 200 proyectos regulados al año. Español nativo, inglés profesional. Remoto, UTC-4.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Caracas",
+      "countryCode": "VE",
+      "region": "Venezuela — Trabajo remoto, UTC-4"
+    },
+    "profiles": [
+      { "network": "LinkedIn", "username": "abr-code", "url": "https://www.linkedin.com/in/abr-code" },
+      { "network": "GitHub", "username": "AbrCodeEs", "url": "https://github.com/AbrCodeEs" },
+      { "network": "Portfolio", "username": "Abraham Escalona", "url": "" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Danube C.A",
+      "position": "Ingeniero de Software Full Stack Senior",
+      "url": "https://danube.services/",
+      "startDate": "2020-05-20",
+      "endDate": "2025-01-01",
+      "summary": "Diseñé y entregué la arquitectura backend de múltiples plataformas empresariales, incluyendo un ERP corporativo, APIs tributarias para organismos gubernamentales y un sistema de cotización para la empresa petrolera nacional.",
+      "highlights": [
+        "Logré reducir un 70% el tiempo de generación de órdenes de compra, medido por los registros operativos del ERP, desarrollando lógica backend modular en Laravel y PostgreSQL.",
+        "Logré automatizar completamente el cálculo de multas tributarias para el ente recaudador nacional, medido por el despliegue exitoso en producción, desarrollando servicios REST con Spring Boot y backend en Java.",
+        "Logré gestionar el cumplimiento normativo en más de 200 proyectos de ingeniería anuales, medido por la adopción total de PDVSA en el sistema SICOT, desarrollando módulos de estimación de costos y flujos APU en Laravel.",
+        "Logré eliminar los pasos manuales en el ciclo de retenciones fiscales, medido por la eliminación de todos los cálculos manuales en el ERP, desarrollando un módulo de retención fiscal automatizado en Laravel.",
+        "Logré mantener la evolución continua de seis plataformas en producción durante más de 4 años, medido por cero incidentes críticos de downtime, aplicando principios SOLID, Clean Architecture y entrega incremental."
+      ]
+    },
+    {
+      "name": "Paytech C.A",
+      "position": "Desarrollador de Software Senior",
+      "url": "https://paytechcorp.com/",
+      "startDate": "2018-08-01",
+      "endDate": "2020-05-10",
+      "summary": "Construí sistemas backend para una empresa fintech que gestiona más de 1.200 terminales POS, incluyendo infraestructura CRM y una plataforma de monitoreo en tiempo real.",
+      "highlights": [
+        "Logré reducir un 35% las incidencias en terminales POS, medido por el volumen de tickets de soporte, desarrollando validación automática en tiempo real en PHP.",
+        "Logré centralizar el monitoreo de infraestructura POS distribuida, medido por la reducción del tiempo de diagnóstico, desarrollando un backend con procesamiento de datos de geolocalización e integración REST.",
+        "Logré entregar nuevas funcionalidades del CRM para más de 1.200 endpoints comerciales, medido por la adopción interna, desarrollando nuevos módulos en PHP y MySQL."
+      ]
+    },
+    {
+      "name": "PostInt C.A",
+      "position": "Desarrollador de Software",
+      "url": "https://aresgroup.tech/",
+      "startDate": "2017-10-01",
+      "endDate": "2018-07-10",
+      "summary": "Desarrollé sistemas web backend y una herramienta de monitoreo geográfico para clientes empresariales.",
+      "highlights": [
+        "Logré entregar múltiples sistemas backend para clientes corporativos, medido por la aceptación formal del cliente, desarrollando backends PHP para sitios WordPress.",
+        "Logré implementar monitoreo geográfico en tiempo real para logística, medido por la adopción operativa de Venepost, desarrollando un backend de rastreo en PHP y Leaflet.js."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "UPTECMS",
+      "url": "https://www.instagram.com/uptecms_dgc",
+      "area": "Ingeniería en Informática",
+      "studyType": "Ingeniero",
+      "startDate": "2017-10-08",
+      "endDate": "2024-05-18",
+      "score": "16/20 — Completada trabajando tiempo completo como ingeniero de software",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    { "name": "PHP", "level": "Avanzado", "category": "Lenguajes", "years": 7, "keywords": ["Backend"] },
+    { "name": "JavaScript", "level": "Avanzado", "category": "Lenguajes", "years": 8, "keywords": ["Backend"] },
+    { "name": "TypeScript", "level": "Avanzado", "category": "Lenguajes", "years": 3, "keywords": ["Backend"] },
+    { "name": "Java", "level": "Avanzado", "category": "Lenguajes", "years": 3, "keywords": ["Spring Boot"] },
+    { "name": "Golang", "level": "Intermedio", "category": "Lenguajes", "years": 2, "keywords": ["Backend"] },
+    { "name": "Laravel", "level": "Avanzado", "category": "Backend", "years": 7, "keywords": ["PHP Framework", "ERP"] },
+    { "name": "Node", "level": "Avanzado", "category": "Backend", "years": 5, "keywords": ["REST API"] },
+    { "name": "Express", "level": "Avanzado", "category": "Backend", "years": 5, "keywords": ["Node.js"] },
+    { "name": "Spring Boot", "level": "Avanzado", "category": "Backend", "years": 3, "keywords": ["Java", "REST API"] },
+    { "name": "PostgreSQL", "level": "Avanzado", "category": "Bases de Datos", "years": 5, "keywords": ["SQL"] },
+    { "name": "MySQL", "level": "Avanzado", "category": "Bases de Datos", "years": 7, "keywords": ["SQL"] },
+    { "name": "Docker", "level": "Avanzado", "category": "DevOps", "years": 5, "keywords": ["Contenedores"] },
+    { "name": "Git", "level": "Avanzado", "category": "DevOps", "years": 8, "keywords": ["Control de Versiones"] },
+    { "name": "CI/CD", "level": "Avanzado", "category": "DevOps", "years": 3, "keywords": ["GitHub Actions"] },
+    { "name": "Linux", "level": "Avanzado", "category": "DevOps", "years": 7, "keywords": ["Servidor"] },
+    { "name": "Clean Architecture", "level": "Avanzado", "category": "Arquitectura", "keywords": ["DDD", "Hexagonal"] },
+    { "name": "REST APIs", "level": "Avanzado", "category": "Arquitectura", "years": 7, "keywords": ["API Design"] },
+    { "name": "Microservices", "level": "Intermedio", "category": "Arquitectura", "keywords": ["SOLID"] },
+    { "name": "PHPUnit", "level": "Intermedio", "category": "Testing", "keywords": ["Unit Testing"] },
+    { "name": "Scrum", "level": "Avanzado", "category": "Metodologías", "keywords": ["Agile"] }
+  ],
+  "languages": [
+    { "language": "Spanish", "fluency": "Nativo" },
+    { "language": "English", "fluency": "Competencia Profesional (B2)" }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": [
+    {
+      "name": "ERP Corporativo (Danube)",
+      "isActive": true,
+      "description": "Backend ERP empresarial con módulos de finanzas, compras, retención fiscal y postventa. Redujo el tiempo de procesamiento de órdenes de compra en un 70%.",
+      "highlights": ["Laravel", "PostgreSQL", "REST API", "ERP", "Automatización Fiscal", "+70%"],
+      "url": "https://danube.services/"
+    },
+    {
+      "name": "Plataforma Tributaria SENIAT",
+      "isActive": true,
+      "description": "Backend de APIs REST para cálculo de multas tributarias, desplegado en producción para el ente recaudador nacional venezolano.",
+      "highlights": ["Spring Boot", "Java", "REST API", "Gobierno", "Cálculo Fiscal"],
+      "url": ""
+    },
+    {
+      "name": "PDVSA SICOT",
+      "isActive": true,
+      "description": "Backend para sistema de cotización que gestiona más de 200 proyectos de ingeniería anuales mediante flujos APU, firma digital y normativa nacional.",
+      "highlights": ["Laravel", "PHP", "Estimación de Costos", "+200 Proyectos/Año"],
+      "url": ""
+    },
+    {
+      "name": "CRM Paytech",
+      "isActive": true,
+      "description": "Backend CRM y plataforma de monitoreo POS con procesamiento de datos de geolocalización para más de 1.200 terminales. Redujo incidencias en un 35%.",
+      "highlights": ["PHP", "Laravel", "MySQL", "CRM", "Monitoreo POS", "-35% Incidencias"],
+      "url": "https://paytechcorp.com/"
+    }
+  ]
+}
