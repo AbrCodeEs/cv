@@ -1,0 +1,158 @@
+{
+  "basics": {
+    "name": "Abraham Escalona",
+    "label": "Ingeniero Mobile y Full Stack — Flutter / React Native",
+    "image": "/me.jpg",
+    "email": "abr.code.es@gmail.com",
+    "phone": "+58 412 905 57 80",
+    "url": "",
+    "summary": "Ingeniero Full Stack y Mobile con más de 8 años de experiencia, incluyendo desarrollo móvil multiplataforma con Flutter, React Native y Kotlin Multiplatform. Entregué una app de finanzas personales con inteligencia artificial (Flutter + Dart) y una plataforma de gestión empresarial (Next.js + TypeScript). Sólida base backend en PHP/Laravel y Node.js. Español nativo, inglés profesional. Remoto, UTC-4.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Caracas",
+      "countryCode": "VE",
+      "region": "Venezuela — Trabajo remoto, UTC-4"
+    },
+    "profiles": [
+      { "network": "LinkedIn", "username": "abr-code", "url": "https://www.linkedin.com/in/abr-code" },
+      { "network": "GitHub", "username": "AbrCodeEs", "url": "https://github.com/AbrCodeEs" },
+      { "network": "Portfolio", "username": "Abraham Escalona", "url": "" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Danube C.A",
+      "position": "Ingeniero de Software Full Stack Senior",
+      "url": "https://danube.services/",
+      "startDate": "2020-05-20",
+      "endDate": "2025-01-01",
+      "summary": "Lideré el desarrollo de plataformas empresariales de misión crítica, construyendo expertise en arquitectura escalable directamente aplicable al desarrollo móvil.",
+      "highlights": [
+        "Logré reducir un 70% el tiempo de procesamiento, medido por los registros operativos del ERP, aplicando los mismos principios de Clean Architecture utilizados en el desarrollo con Flutter.",
+        "Logré mantener la operación de seis plataformas empresariales en producción durante más de 4 años, medido por continuidad ininterrumpida, mediante patrones arquitecturales aplicables tanto en web como en mobile.",
+        "Logré diseñar e implementar APIs REST para plataformas gubernamentales y bancarias de alto tráfico, medido por el uso en producción diario, desarrollando servicios que sirven como la misma capa API consumida por clientes móviles."
+      ]
+    },
+    {
+      "name": "Paytech C.A",
+      "position": "Desarrollador de Software Senior",
+      "url": "https://paytechcorp.com/",
+      "startDate": "2018-08-01",
+      "endDate": "2020-05-10",
+      "summary": "Construí sistemas backend y de monitoreo, adquiriendo experiencia profunda en flujos de datos en tiempo real e interfaces orientadas a APIs, competencias fundamentales del desarrollo móvil.",
+      "highlights": [
+        "Logré reducir un 35% las incidencias POS, medido por el volumen de tickets de soporte, desarrollando monitoreo automatizado en tiempo real en PHP — equivalente a patrones de servicios en segundo plano en mobile.",
+        "Logré implementar rastreo geolocalizado centralizado, medido por la adopción operativa, desarrollando una plataforma en tiempo real con habilidades que se mapean directamente a servicios GPS y de localización en mobile."
+      ]
+    },
+    {
+      "name": "PostInt C.A",
+      "position": "Desarrollador de Software",
+      "url": "https://aresgroup.tech/",
+      "startDate": "2017-10-01",
+      "endDate": "2018-07-10",
+      "summary": "Construí sistemas web e interfaces de monitoreo interactivas, estableciendo habilidades fundamentales en UI multiplataforma e integración de datos.",
+      "highlights": [
+        "Logré implementar rastreo geográfico en tiempo real, medido por la adopción del cliente, desarrollando un sistema de monitoreo con Leaflet.js.",
+        "Logré entregar múltiples plataformas para clientes, medido por la aceptación formal, desarrollando soluciones PHP y WordPress."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "UPTECMS",
+      "url": "https://www.instagram.com/uptecms_dgc",
+      "area": "Ingeniería en Informática",
+      "studyType": "Ingeniero",
+      "startDate": "2017-10-08",
+      "endDate": "2024-05-18",
+      "score": "16/20 — Completada trabajando tiempo completo como ingeniero de software",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    { "name": "Flutter", "level": "Intermedio", "category": "Móvil", "years": 2, "keywords": ["Multiplataforma", "Dart"] },
+    { "name": "React Native", "level": "Intermedio", "category": "Móvil", "years": 1, "keywords": ["Multiplataforma"] },
+    { "name": "KMP", "level": "Intermedio", "category": "Móvil", "keywords": ["Kotlin Multiplatform"] },
+    { "name": "PHP", "level": "Avanzado", "category": "Lenguajes", "years": 7, "keywords": ["Backend"] },
+    { "name": "JavaScript", "level": "Avanzado", "category": "Lenguajes", "years": 8, "keywords": ["Frontend", "Backend"] },
+    { "name": "TypeScript", "level": "Avanzado", "category": "Lenguajes", "years": 3, "keywords": ["Frontend"] },
+    { "name": "Laravel", "level": "Avanzado", "category": "Backend", "years": 7, "keywords": ["PHP Framework"] },
+    { "name": "Node", "level": "Avanzado", "category": "Backend", "years": 5, "keywords": ["REST API"] },
+    { "name": "Vue", "level": "Avanzado", "category": "Frontend", "years": 5, "keywords": ["JavaScript Framework"] },
+    { "name": "React", "level": "Avanzado", "category": "Frontend", "years": 4, "keywords": ["JavaScript Library"] },
+    { "name": "Next.js", "level": "Avanzado", "category": "Frontend", "years": 2, "keywords": ["React"] },
+    { "name": "PostgreSQL", "level": "Avanzado", "category": "Bases de Datos", "years": 5, "keywords": ["SQL"] },
+    { "name": "MySQL", "level": "Avanzado", "category": "Bases de Datos", "years": 7, "keywords": ["SQL"] },
+    { "name": "Docker", "level": "Avanzado", "category": "DevOps", "years": 5, "keywords": ["Contenedores"] },
+    { "name": "Git", "level": "Avanzado", "category": "DevOps", "years": 8, "keywords": ["Control de Versiones"] },
+    { "name": "Clean Architecture", "level": "Avanzado", "category": "Arquitectura", "keywords": ["SOLID", "DDD"] },
+    { "name": "REST APIs", "level": "Avanzado", "category": "Arquitectura", "years": 7, "keywords": ["API Design"] },
+    { "name": "Scrum", "level": "Avanzado", "category": "Metodologías", "keywords": ["Agile"] }
+  ],
+  "languages": [
+    { "language": "Spanish", "fluency": "Nativo" },
+    { "language": "English", "fluency": "Competencia Profesional (B2)" }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": [
+    {
+      "name": "Aion Money",
+      "isActive": true,
+      "description": "App de finanzas personales con IA: categorización inteligente de gastos, presupuestos, metas de ahorro, pagos recurrentes y arquitectura offline-first en Flutter.",
+      "highlights": ["Flutter", "Dart", "IA", "Finanzas Personales", "Offline First", "Clean Architecture"],
+      "url": ""
+    },
+    {
+      "name": "Fintro (Venezuela Fintech Forum App)",
+      "isActive": true,
+      "description": "App móvil oficial del evento fintech más importante de Venezuela. Permite networking entre asistentes mediante coincidencia por presencia, visualizar la agenda del evento y ponencias, explorar sponsors y stands de exhibidores. Incluye chat en tiempo real, check-in por QR, asistente de IA ARA.IA y configuración de WiFi.",
+      "highlights": [
+        "Flutter", "Dart", "PostgreSQL",
+        "Chat en Tiempo Real", "Socket.IO",
+        "Networking", "Eventos", "Asistente IA",
+        "QR Check-in", "Geofencing", "Clean Architecture"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.venezuelafintech.evento"
+    },
+    {
+      "name": "Fintro Admin (Venezuela Fintech Forum)",
+      "isActive": true,
+      "description": "Panel de administración completo para gestionar el evento Venezuela Fintech Forum. CRUD completo para asistentes, ponentes, sponsors, stands, sesiones y configuración de presencia para networking. Métricas en tiempo real, notificaciones push, gestión de check-in y moderación de contenido.",
+      "highlights": [
+        "Next.js 16", "React 19", "TypeScript",
+        "App Router", "Prisma", "PostgreSQL",
+        "RBAC", "Dashboard en Tiempo Real", "Métricas",
+        "Notificaciones Push", "Gestión de Eventos"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Histori Studio",
+      "isActive": true,
+      "description": "Plataforma de gestión empresarial para estudios de tatuajes con agenda, CRM y ventas — patrones UX directamente aplicables al desarrollo de apps móviles.",
+      "highlights": ["Next.js", "TypeScript", "React", "CRM", "Agenda", "Automatización"],
+      "url": ""
+    },
+    {
+      "name": "Plataforma de Pagos BNC",
+      "isActive": true,
+      "description": "Plataforma bancaria de pagos con procesamiento transaccional en tiempo real — arquitectura directamente relevante para apps móviles fintech.",
+      "highlights": ["Nuxt.js", "Node.js", "Banca", "Transacciones en Tiempo Real"],
+      "url": ""
+    },
+    {
+      "name": "ERP Corporativo (Danube)",
+      "isActive": true,
+      "description": "Plataforma ERP empresarial que demuestra experiencia en arquitecturas a gran escala, aplicables al diseño de apps móviles complejas.",
+      "highlights": ["Laravel", "Vue.js", "PostgreSQL", "REST API", "Arquitectura Modular", "+70%"],
+      "url": "https://danube.services/"
+    }
+  ]
+}

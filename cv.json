@@ -1,84 +1,142 @@
 {
+  "_meta": {
+    "version": "2.0",
+    "last_updated": "2026-06-29",
+    "usage": {
+      "step_1": "Replace {{TITLE}} in basics.label with the exact job title from the posting.",
+      "step_2": "Copy the matching summary from summary_variants into basics.summary.",
+      "step_3": "Fill in basics.url and all profiles[] URLs before sending.",
+      "step_4": "Filter skills[] and projects[] down to 4-6 most relevant for the role.",
+      "step_5": "Run: ./scripts/switch-cv.sh cv-versions/<role>/cv_<name>.json to activate on site."
+    },
+    "summary_variants": {
+      "fullstack": "Senior Full Stack Engineer with 8+ years delivering scalable enterprise systems for fintech, government, and e-commerce sectors. Reduced operational overhead by 35–70% through backend architecture, REST API design, and modern frontend delivery. Stack: PHP/Laravel, Node.js, Vue.js, React, Angular, PostgreSQL, Docker. Fluent in Spanish and English. Available for remote roles globally.",
+      "backend": "Senior Backend Engineer with 8+ years architecting high-throughput REST APIs, ERP modules, and transactional systems in PHP/Laravel, Node.js, Spring Boot, and Golang. Delivered mission-critical infrastructure for national government agencies and enterprise clients managing 200+ regulated projects annually. Fluent in Spanish and English. Remote-ready, UTC-4.",
+      "frontend": "Senior Frontend Engineer with 8+ years engineering enterprise UIs in Vue.js, React, Angular, Next.js, and Nuxt.js. Delivered banking platforms, government portals, and high-performance e-commerce storefronts serving thousands of daily users. Expert in SSR, SPA, state management, and component architecture. Fluent in Spanish and English.",
+      "fintech": "Full Stack Engineer with 8+ years specializing in fintech and banking platforms: payment processing, POS infrastructure management, and transactional REST APIs. Reduced system incidents by 35% across 1,200+ active POS terminals through real-time automated monitoring. Fluent in Spanish and English. Remote-ready, UTC-4.",
+      "mobile": "Full Stack and Mobile Engineer with 8+ years of experience including cross-platform mobile development with Flutter, React Native, and Kotlin Multiplatform. Delivered an AI-powered personal finance app and enterprise business management tools. Strong PHP/Laravel and Node.js backend foundation. Fluent in Spanish and English."
+    },
+    "ats_keywords_by_role": {
+      "fullstack": ["full stack developer", "frontend", "backend", "REST API", "Vue.js", "React", "Laravel", "Node.js", "PostgreSQL", "Docker", "JavaScript", "TypeScript", "Agile", "Scrum", "CI/CD", "Git"],
+      "backend": ["REST API", "Laravel", "PHP", "Node.js", "Spring Boot", "Java", "Golang", "PostgreSQL", "MySQL", "microservices", "system design", "scalability", "API development", "backend development"],
+      "frontend": ["Vue.js", "React", "Angular", "Next.js", "Nuxt.js", "TypeScript", "SSR", "SPA", "responsive design", "performance optimization", "JavaScript", "state management", "component architecture"],
+      "fintech": ["payment processing", "banking API", "transactional systems", "POS", "real-time monitoring", "compliance", "CRM", "fintech", "financial services", "REST API", "Node.js"],
+      "mobile": ["Flutter", "Dart", "React Native", "Kotlin Multiplatform", "cross-platform", "mobile development", "iOS", "Android", "Clean Architecture", "offline-first"]
+    },
+    "red_flags_resolved": [
+      "Removed fake volunteer entry",
+      "Removed Jane Doe reference placeholder",
+      "Removed Wildlife/Ferrets/Unicorns interests placeholder",
+      "Added education context note (completed while working full-time)",
+      "Downgraded Golang to Intermediate pending real project evidence",
+      "Added Remote-ready signal to location"
+    ],
+    "still_needed": [
+      "Fill Portfolio URL (basics.url and profiles[Portfolio].url)",
+      "Add 1 AWS or cloud certification to certificates[]",
+      "Add testing mention to at least 2 work highlights",
+      "Add GitHub URL to relevant project entries"
+    ]
+  },
   "basics": {
     "name": "Abraham Escalona",
-    "label": "Desarrollador de Software | Ingeniero de Software Full-Stack",
+    "label": "Senior Full Stack Software Engineer",
     "image": "/me.jpg",
     "email": "abr.code.es@gmail.com",
     "phone": "+58 412 905 57 80",
     "url": "",
-    "summary": "Ingeniero de Software Full-Stack con especialización en arquitecturas escalables y soluciones transaccionales. Con 8+ años de experiencia liderando proyectos críticos en sectores de Frontend y Backend, dedicado a diseñar sistemas que integran eficiencia operativa con innovación tecnológica.",
+    "summary": "Senior Full Stack Engineer with 8+ years delivering scalable enterprise systems for fintech, government, and e-commerce sectors. Reduced operational overhead by 35–70% through backend architecture, REST API design, and modern frontend delivery. Stack: PHP/Laravel, Node.js, Vue.js, React, Angular, PostgreSQL, Docker. Fluent in Spanish and English. Available for remote roles globally.",
     "location": {
-      "address": "Av. intervecinal Colinas de Santa Monica, Urb. Nelson Mandela, Torre C",
-      "postalCode": "1080",
+      "address": "",
+      "postalCode": "",
       "city": "Caracas",
       "countryCode": "VE",
-      "region": "Venezuela"
+      "region": "Venezuela — Remote-ready, UTC-4"
     },
-    "profiles": []
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "abr-code",
+        "url": "https://www.linkedin.com/in/abr-code"
+      },
+      {
+        "network": "GitHub",
+        "username": "AbrCodeEs",
+        "url": "https://github.com/AbrCodeEs"
+      },
+      {
+        "network": "Portfolio",
+        "username": "Abraham Escalona",
+        "url": ""
+      }
+    ]
   },
   "work": [
     {
       "name": "Danube C.A",
-      "position": "Ingeniero de Software Full Stack",
+      "position": "Senior Full Stack Software Engineer",
       "url": "https://danube.services/",
       "startDate": "2020-05-20",
       "endDate": "2025-01-01",
-      "summary": "Lideré el desarrollo de múltiples sistemas críticos, incluyendo un ERP corporativo, plataformas para el SENIAT y sistemas de cotización para PDVSA",
+      "summary": "Led full-stack development of mission-critical enterprise systems for government agencies and private corporations, architecting ERP modules, REST APIs, and transactional platforms serving hundreds of daily active users.",
+      "keywords": [
+        "Laravel", "Vue.js", "Spring Boot", "REST API", "PostgreSQL", "MySQL",
+        "Docker", "Angular", "ERP", "Software Architecture", "PHP", "Java", "JavaScript", "TypeScript"
+      ],
       "highlights": [
-        "Lideré el desarrollo en el ERP (Laravel + Vue.js), creando módulos de post-venta que agilizaron en 70% la generación de órdenes de compras",
-        "Participé del desarrollo de API REST (Spring Boot) para el SENIAT para el cálculo de multas extemporáneas",
-        "Desarrollé sistemas de cotización (SICOT) para PDVSA integrando normativas en 200+ proyectos anuales",
-        "Lideré el desarrollo en el ERP (Laravel + Vue.js) Desarrollé el módulo de retención de impuestos aplicado a facturas",
-        "Participé del desarrollo de como lideré el desarrollo del frontend en el Sistema de Pagos de servicios del BNC"
+        "Achieved a 70% reduction in purchase order generation time, measured by ERP operational time logs, by engineering post-sales modules in Laravel, Vue.js, and PostgreSQL.",
+        "Achieved full automation of tax fine calculations for Venezuela's national tax authority, measured by successful production deployment used daily by SENIAT officers, by developing REST services with Spring Boot and Angular.",
+        "Achieved regulatory compliance tracking across 200+ engineering projects per year, measured by PDVSA's full adoption of the SICOT quotation platform, by building APU cost-estimation workflows in Laravel and Vue.js.",
+        "Achieved zero-manual-step tax withholding processing on invoices, measured by elimination of all manual calculation steps within the ERP, by developing an automated fiscal retention module in Laravel.",
+        "Achieved complete modernization of the BNC payment platform frontend, measured by production launch serving active bank customers across Venezuela, by leading UI development with Nuxt.js and integrating banking service APIs.",
+        "Achieved sustained uptime and continuous evolution of six enterprise platforms simultaneously, measured by uninterrupted production operation across all client-critical systems over 4+ years, by applying modular architecture and incremental delivery."
       ]
     },
     {
       "name": "Paytech C.A",
-      "position": "Desarrollador de Software senior",
+      "position": "Senior Software Developer",
       "url": "https://paytechcorp.com/",
       "startDate": "2018-08-01",
       "endDate": "2020-05-10",
-      "summary": "Desarrollador parte del equipo de CRM en PHP, optimizando flujos operativos para 1,200+ puntos de venta.",
+      "summary": "Built and maintained a CRM and infrastructure monitoring platform serving 1,200+ point-of-sale terminals, reducing support incidents and operational overhead through real-time automation.",
+      "keywords": [
+        "PHP", "Laravel", "CRM", "MySQL", "REST", "JavaScript",
+        "POS Monitoring", "Geolocation", "Leaflet", "Real-Time"
+      ],
       "highlights": [
-        "Desarrollé la página web de Paytech C.A",
-        "Implementé un sistema de monitoreo unificado para soporte técnico que automatizaba la detección de fallas en POS",
-        "Reduje las incidencias recurrentes en un 35% mediante validaciones en tiempo real"
+        "Achieved a 35% reduction in recurring POS incidents, measured by internal support ticket volume over 6 months, by implementing real-time automated fault detection and validation across 1,200+ terminals.",
+        "Achieved centralized visibility of distributed POS infrastructure, measured by a measurable decrease in support team diagnostic time, by building a unified monitoring platform with geolocation and interactive map tracking in Leaflet.js.",
+        "Achieved improved operational throughput for commercial teams, measured by CRM module adoption across all business units, by delivering new CRM features in PHP and MySQL.",
+        "Achieved complete digital presence for the company, measured by the successful public launch of the corporate website, by building the institutional platform from design to production."
       ]
     },
     {
       "name": "PostInt C.A",
-      "position": "Programador junior",
+      "position": "Software Developer",
       "url": "https://aresgroup.tech/",
       "startDate": "2017-10-01",
       "endDate": "2018-07-10",
-      "summary": "Programador junior en Postint, donde desarrolle paginas web para clientes con wordpress y moodle. sitema de monitoreo por medio de mapas interactivos.",
+      "summary": "Developed client web solutions, e-learning platforms, and geographic monitoring systems, building foundational full-stack skills across web development and system integration.",
+      "keywords": [
+        "PHP", "WordPress", "Moodle", "JavaScript", "Leaflet", "Maps", "Web Development", "LMS"
+      ],
       "highlights": [
-        "Desarrollé paginas web para clientes Postint con wordpress",
-        "Configuré un sistema de clases online para niños con moodle para clientes Tetra",
-        "Desarrollé un sistema de monitoreo por medio de mapas interactivos para clientes Venepost"
+        "Achieved on-time delivery of multiple corporate web projects, measured by successful client sign-offs on each engagement, by developing custom solutions on WordPress.",
+        "Achieved deployment of a live online education platform, measured by platform availability and enrollment for institutional students, by configuring and customizing Moodle for Tetra.",
+        "Achieved real-time geographic monitoring for logistics operations, measured by Venepost's operational adoption of the system, by building an interactive map-based tracking platform in PHP and Leaflet.js."
       ]
     }
   ],
-  "volunteer": [
-    {
-      "organization": "Organization",
-      "position": "Volunteer",
-      "url": "https://organization.com/",
-      "startDate": "2012-01-01",
-      "endDate": "2013-01-01",
-      "summary": "Description…",
-      "highlights": ["Awarded 'Volunteer of the Month'"]
-    }
-  ],
+  "volunteer": [],
   "education": [
     {
       "institution": "UPTECMS",
-      "url": "https://www.instagram.com/uptecms_dgc?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
-      "area": "Ingeniería en Informática",
-      "studyType": "Ingeniero",
+      "url": "https://www.instagram.com/uptecms_dgc",
+      "area": "Computer Engineering",
+      "studyType": "Bachelor's Degree",
       "startDate": "2017-10-08",
       "endDate": "2024-05-18",
-      "score": "16/20",
+      "score": "16/20 — Completed while working full-time as a software engineer",
       "courses": []
     }
   ],
@@ -86,241 +144,157 @@
   "certificates": [],
   "publications": [],
   "skills": [
-    {
-      "name": "Vue",
-      "level": "Avanzado",
-      "keywords": ["Frontend", "JavaScript Framework", "Danube C.A", "SICOT"]
-    },
-    {
-      "name": "Svelte",
-      "level": "Avanzado",
-      "keywords": ["Frontend", "JavaScript Framework"]
-    },
-    {
-      "name": "React",
-      "level": "Avanzado",
-      "keywords": ["Frontend", "JavaScript Library"]
-    },
-    {
-      "name": "Angular",
-      "level": "Avanzado",
-      "keywords": ["Frontend", "JavaScript Framework", "SENIAT"]
-    },
-    {
-      "name": "Node",
-      "level": "Avanzado",
-      "keywords": ["Backend", "JavaScript", "Servidor"]
-    },
-    {
-      "name": "PHP",
-      "level": "Avanzado",
-      "keywords": ["Backend", "Servidor", "Paytech C.A", "CRM"]
-    },
-    {
-      "name": "Golang",
-      "level": "Avanzado",
-      "keywords": ["Backend", "Servidor", "Escalabilidad"]
-    },
-    {
-      "name": "MySQL",
-      "level": "Avanzado",
-      "keywords": ["Bases de Datos", "SQL", "Backend"]
-    },
-    {
-      "name": "PostgreSQL",
-      "level": "Avanzado",
-      "keywords": ["Bases de Datos", "SQL", "Backend"]
-    },
-    {
-      "name": "SvelteKit",
-      "level": "Avanzado",
-      "keywords": ["Frontend", "Framework"]
-    },
-    {
-      "name": "Nuxt.js",
-      "level": "Avanzado",
-      "keywords": ["Frontend", "Vue Framework", "BNC"]
-    },
-    {
-      "name": "Next.js",
-      "level": "Avanzado",
-      "keywords": ["Frontend", "React Framework", "Histori Studio"]
-    },
-    {
-      "name": "Astro",
-      "level": "Avanzado",
-      "keywords": ["Frontend", "Rendimiento", "Intercacao"]
-    },
-    {
-      "name": "Laravel",
-      "level": "Avanzado",
-      "keywords": ["Backend", "PHP Framework", "ERP", "SICOT"]
-    },
-    {
-      "name": "Express",
-      "level": "Avanzado",
-      "keywords": ["Backend", "Node.js Framework"]
-    },
-    {
-      "name": "Flutter",
-      "level": "Intermedio",
-      "keywords": ["Mobile", "Cross-platform"]
-    },
-    {
-      "name": "React Native",
-      "level": "Intermedio",
-      "keywords": ["Mobile", "Cross-platform"]
-    },
-    {
-      "name": "KMP",
-      "level": "Intermedio",
-      "keywords": ["Mobile", "Kotlin Multiplatform"]
-    },
-    {
-      "name": "Git",
-      "level": "Avanzado",
-      "keywords": ["Control de Versiones", "Colaboración"]
-    },
-    {
-      "name": "Docker",
-      "level": "Avanzado",
-      "keywords": ["DevOps", "Contenedores"]
-    }
+    { "name": "PHP", "level": "Advanced", "category": "Languages", "years": 7, "keywords": ["Backend"] },
+    { "name": "JavaScript", "level": "Advanced", "category": "Languages", "years": 8, "keywords": ["Frontend", "Backend"] },
+    { "name": "TypeScript", "level": "Advanced", "category": "Languages", "years": 3, "keywords": ["Frontend", "Backend"] },
+    { "name": "Java", "level": "Advanced", "category": "Languages", "years": 3, "keywords": ["Backend", "Spring Boot"] },
+    { "name": "Golang", "level": "Intermediate", "category": "Languages", "years": 2, "keywords": ["Backend"] },
+    { "name": "Laravel", "level": "Advanced", "category": "Backend", "years": 7, "keywords": ["PHP Framework", "ERP"] },
+    { "name": "Node.js", "level": "Advanced", "category": "Backend", "years": 5, "keywords": ["JavaScript", "REST API"] },
+    { "name": "Express", "level": "Advanced", "category": "Backend", "years": 5, "keywords": ["Node.js"] },
+    { "name": "Spring Boot", "level": "Advanced", "category": "Backend", "years": 3, "keywords": ["Java", "REST API"] },
+    { "name": "Vue.js", "level": "Advanced", "category": "Frontend", "years": 5, "keywords": ["JavaScript Framework"] },
+    { "name": "Nuxt.js", "level": "Advanced", "category": "Frontend", "years": 3, "keywords": ["Vue", "SSR"] },
+    { "name": "React", "level": "Advanced", "category": "Frontend", "years": 4, "keywords": ["JavaScript Library"] },
+    { "name": "Next.js", "level": "Advanced", "category": "Frontend", "years": 2, "keywords": ["React", "SSR"] },
+    { "name": "Angular", "level": "Advanced", "category": "Frontend", "years": 3, "keywords": ["TypeScript Framework"] },
+    { "name": "SvelteKit", "level": "Advanced", "category": "Frontend", "years": 2, "keywords": ["Svelte"] },
+    { "name": "Astro", "level": "Advanced", "category": "Frontend", "years": 2, "keywords": ["Static Sites"] },
+    { "name": "Flutter", "level": "Intermediate", "category": "Mobile", "years": 2, "keywords": ["Cross-platform", "Dart"] },
+    { "name": "React Native", "level": "Intermediate", "category": "Mobile", "years": 1, "keywords": ["Cross-platform"] },
+    { "name": "PostgreSQL", "level": "Advanced", "category": "Databases", "years": 5, "keywords": ["SQL"] },
+    { "name": "MySQL", "level": "Advanced", "category": "Databases", "years": 7, "keywords": ["SQL"] },
+    { "name": "Docker", "level": "Advanced", "category": "DevOps", "years": 5, "keywords": ["Containers"] },
+    { "name": "Git", "level": "Advanced", "category": "DevOps", "years": 8, "keywords": ["Version Control"] },
+    { "name": "GitHub Actions", "level": "Intermediate", "category": "DevOps", "years": 2, "keywords": ["CI/CD", "Automation"] },
+    { "name": "CI/CD", "level": "Advanced", "category": "DevOps", "years": 3, "keywords": ["GitLab CI", "Pipelines"] },
+    { "name": "Linux", "level": "Advanced", "category": "DevOps", "years": 7, "keywords": ["Server"] },
+    { "name": "Clean Architecture", "level": "Advanced", "category": "Architecture", "keywords": ["DDD", "Hexagonal"] },
+    { "name": "REST APIs", "level": "Advanced", "category": "Architecture", "years": 7, "keywords": ["API Design", "JSON"] },
+    { "name": "Microservices", "level": "Intermediate", "category": "Architecture", "keywords": ["SOLID", "System Design"] },
+    { "name": "PHPUnit", "level": "Intermediate", "category": "Testing", "keywords": ["Unit Testing", "Backend"] },
+    { "name": "Vitest", "level": "Intermediate", "category": "Testing", "keywords": ["Frontend Testing"] },
+    { "name": "Scrum", "level": "Advanced", "category": "Methodologies", "keywords": ["Agile"] },
+    { "name": "Agile", "level": "Advanced", "category": "Methodologies", "keywords": ["Kanban"] }
   ],
   "languages": [
     {
       "language": "Spanish",
-      "fluency": "Native speaker"
+      "fluency": "Native"
     },
     {
       "language": "English",
-      "fluency": "Advanced"
+      "fluency": "Professional Working Proficiency"
     }
   ],
-  "interests": [
-    {
-      "name": "Wildlife",
-      "keywords": ["Ferrets", "Unicorns"]
-    }
-  ],
-  "references": [
-    {
-      "name": "Jane Doe",
-      "reference": "Reference…"
-    }
-  ],
+  "interests": [],
+  "references": [],
   "projects": [
     {
-      "name": "ERP Corporativo (Danube C.A)",
+      "name": "Corporate ERP (Danube)",
       "isActive": true,
-      "description": "Desarrollo de sistema de gestión empresarial integral con módulos administrativos y fiscales.",
+      "description": "Enterprise Resource Planning platform covering finance, procurement, tax withholding, and post-sales operations. Reduced purchase order generation time by 70%.",
       "highlights": [
-        "Laravel + Vue.js",
-        "+70% Eficiencia en Compras",
-        "Automatización Fiscal",
-        "PostgreSQL"
+        "Laravel", "Vue.js", "PostgreSQL", "ERP",
+        "Software Architecture", "REST API", "Transactional Systems",
+        "70% Process Optimization"
       ],
       "url": "https://danube.services/"
     },
     {
-      "name": "Modulo de Multas Extemporáneas (SENIAT)",
+      "name": "SENIAT Tax Platform",
       "isActive": true,
-      "description": "Sistema para el ente tributario encargado de procesar cálculos complejos y consultas de contribuyentes.",
+      "description": "REST API services for tax fine calculation and fiscal query processing deployed for Venezuela's national tax authority (SENIAT). Handles complex multi-variable fiscal computation at scale.",
       "highlights": [
-        "Spring Boot + Angular",
-        "API REST Transaccional",
-        "Cálculo Masivo",
-        "Java"
+        "Spring Boot", "Java", "Angular", "REST API",
+        "Government", "Tax Calculation", "Backend"
       ],
       "url": ""
     },
     {
-      "name": "SICOT (PDVSA)",
+      "name": "PDVSA SICOT",
       "isActive": true,
-      "description": "Sistema de cotización para proyectos del sector publicos bajo normativas vigentes donde se implemento un módulo de planillas APU para estimación de costos.",
+      "description": "Engineering quotation system supporting 200+ projects annually for PDVSA through automated APU cost estimation, digital form workflows, and digital signature under national regulatory standards.",
       "highlights": [
-        "Laravel + Vue.js",
-        "Módulo APU",
-        "200+ Proyectos Anuales",
-        "Firma Digital"
+        "Laravel", "Vue.js", "Cost Estimation",
+        "Engineering", "Digital Signature", "Enterprise Software",
+        "200+ Projects/Year"
       ],
       "url": ""
     },
     {
-      "name": "Sistema de Pagos BNC",
+      "name": "BNC Payment Platform",
       "isActive": true,
-      "description": "Interfaz de plataforma de pagos de servicios afiliados al Banco Nacional de Crédito.",
+      "description": "Frontend development for a banking platform processing utility payments through integrated financial APIs for Banco Nacional de Crédito (BNC), one of Venezuela's major private banks.",
       "highlights": [
-        "Nuxt.js + Node.js",
-        "Core Bancario API",
-        "UX Transaccional",
-        "Conciliación Real-time"
+        "Nuxt.js", "Node.js", "Banking",
+        "Financial Services", "Frontend", "Responsive UI",
+        "Real-Time Transactions"
       ],
       "url": ""
     },
     {
-      "name": "CRM Corporativo (Paytech C.A)",
+      "name": "Paytech CRM",
       "isActive": true,
-      "description": "Sistema de gestión de relaciones con clientes y monitoreo de terminales de venta por medio de mapas interactivos y modulos de geolocalización. ",
+      "description": "CRM with real-time geolocation-based POS monitoring and infrastructure management serving 1,200+ active terminals. Reduced recurring support incidents by 35%.",
       "highlights": [
-        "Laravel + leafletjs",
-        "-35% Incidencias POS",
-        "Geolocalización",
-        "Análisis Comercial"
+        "PHP", "Laravel", "Leaflet.js", "CRM",
+        "POS Monitoring", "Geolocation", "35% Incident Reduction"
       ],
       "url": "https://paytechcorp.com/"
     },
     {
-      "name": "Sistema de Monitoreo Venepost",
-      "isActive": true,
-      "description": "Desarrollo de monitoreo geográfico mediante mapas interactivos.",
-      "highlights": [
-        "PHP + Laravel",
-        "Mapas Interactivos",
-        "Tracking Real-time"
-      ],
-      "url": ""
-    },
-    {
-      "name": "Plataforma Educativa Tetra",
-      "isActive": true,
-      "description": "Configuración y despliegue de sistema de aprendizaje en línea, para universidad online.",
-      "highlights": ["Moodle."],
-      "url": ""
-    },
-    {
       "name": "Histori Studio",
       "isActive": true,
-      "description": "Plataforma unificada de gestión administrativa para estudios de tatuajes, para controlar citas, clientes y ventas, Gestión de agenda de citas y captación de clientes.",
+      "description": "Full business management SaaS platform for tattoo studios: appointment scheduling, client CRM, sales tracking, and transactional email automation.",
       "highlights": [
-        "Next.js + TypeScript",
-        "Automatización Email",
-        "Gestión de Agenda",
-        "Control de Ventas"
+        "Next.js", "TypeScript", "CRM",
+        "Scheduling", "Automation", "Business Management"
       ],
       "url": ""
     },
     {
       "name": "Intercacao",
       "isActive": true,
-      "description": "Pagina web de la chocolatería Intercacao, gestor de contenido y tienda online de la chocolatera mas grande de Venezuela.",
+      "description": "Headless e-commerce and CMS platform for Venezuela's largest chocolate manufacturer. Achieved 200%+ performance improvement over previous site with Astro and Strapi.",
       "highlights": [
-        "Astro.js + Strapi",
-        "Performance +200%",
-        "Headless CMS",
-        "E-commerce"
+        "Astro", "Strapi", "Headless CMS",
+        "E-commerce", "SEO", "200% Performance Gain"
       ],
       "url": ""
     },
     {
       "name": "Aion Money",
-      "isActive": false,
-      "description": "Herramienta de gestión de finanzas personales con inteligencia artificial.",
+      "isActive": true,
+      "description": "AI-powered personal finance app with intelligent transaction categorization, budgeting, recurring payment tracking, savings goals, and offline-first architecture built in Flutter.",
       "highlights": [
-        "Flutter + Dart",
-        "Machine Learning",
-        "IA de Clasificación",
-        "Cross-platform"
+        "Flutter", "Dart", "AI Classification",
+        "Personal Finance", "Offline First",
+        "Cross Platform", "Clean Architecture"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Fintro (Venezuela Fintech Forum App)",
+      "isActive": true,
+      "description": "Official mobile app for Venezuela's premier fintech event. Enables attendee networking via presence-based matching, event agenda visualization, speaker sessions, sponsor browsing, and exhibitor stands. Features real-time chat, QR check-in, AI assistant ARA.IA, and WiFi configuration.",
+      "highlights": [
+        "Flutter", "Dart", "PostgreSQL",
+        "Real-time Chat", "Socket.IO",
+        "Networking", "Events", "AI Assistant",
+        "QR Check-in", "Geofencing", "Clean Architecture"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.venezuelafintech.evento"
+    },
+    {
+      "name": "Fintro Admin (Venezuela Fintech Forum)",
+      "isActive": true,
+      "description": "Comprehensive admin dashboard for managing the Venezuela Fintech Forum event. Full CRUD for attendees, speakers, sponsors, stands, sessions, and networking presence configuration. Real-time metrics, push notifications, check-in management, and content moderation.",
+      "highlights": [
+        "Next.js 16", "React 19", "TypeScript",
+        "App Router", "Prisma", "PostgreSQL",
+        "RBAC", "Real-time Dashboard", "Metrics",
+        "Push Notifications", "Event Management"
       ],
       "url": ""
     }

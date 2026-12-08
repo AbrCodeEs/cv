@@ -1,0 +1,182 @@
+{
+  "basics": {
+    "name": "Abraham Escalona",
+    "label": "Mobile & Full Stack Engineer — Flutter / React Native",
+    "image": "/me.jpg",
+    "email": "abr.code.es@gmail.com",
+    "phone": "+58 412 905 57 80",
+    "url": "",
+    "summary": "Full Stack and Mobile Engineer with 8+ years of experience including cross-platform mobile development with Flutter, React Native, and Kotlin Multiplatform. Shipped an AI-powered personal finance app (Flutter + Dart) and an enterprise business management platform (Next.js + TypeScript). Strong backend foundation in PHP/Laravel and Node.js. Fluent in Spanish and English. Remote-ready, UTC-4.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Caracas",
+      "countryCode": "VE",
+      "region": "Venezuela — Remote-ready, UTC-4"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "abr-code",
+        "url": "https://www.linkedin.com/in/abr-code"
+      },
+      {
+        "network": "GitHub",
+        "username": "AbrCodeEs",
+        "url": "https://github.com/AbrCodeEs"
+      },
+      {
+        "network": "Portfolio",
+        "username": "Abraham Escalona",
+        "url": ""
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Danube C.A",
+      "position": "Senior Full Stack Software Engineer",
+      "url": "https://danube.services/",
+      "startDate": "2020-05-20",
+      "endDate": "2025-01-01",
+      "summary": "Led delivery of enterprise platforms across web and backend stacks, building deep expertise in scalable architecture that directly transfers to mobile development.",
+      "highlights": [
+        "Achieved a 70% reduction in processing time, measured by ERP operational logs, by engineering modular features in Laravel and Vue.js — applying the same Clean Architecture principles used in Flutter development.",
+        "Achieved delivery of six enterprise production systems simultaneously, measured by uninterrupted operation over 4+ years, by maintaining disciplined architectural patterns applicable across web and mobile.",
+        "Achieved REST API design and implementation for high-traffic government and banking platforms, measured by production deployment and daily active use, by building Spring Boot and Node.js services — the same API layer consumed by mobile clients."
+      ]
+    },
+    {
+      "name": "Paytech C.A",
+      "position": "Senior Software Developer",
+      "url": "https://paytechcorp.com/",
+      "startDate": "2018-08-01",
+      "endDate": "2020-05-10",
+      "summary": "Built monitoring and CRM backend systems, gaining deep experience with real-time data flows and API-driven interfaces — a core mobile development competency.",
+      "highlights": [
+        "Achieved a 35% reduction in POS incidents, measured by support ticket volume, by building real-time automated monitoring in PHP — equivalent to background service patterns in mobile.",
+        "Achieved centralized device tracking, measured by operational adoption, by building a real-time geolocation platform — skills that map directly to mobile GPS and location services."
+      ]
+    },
+    {
+      "name": "PostInt C.A",
+      "position": "Software Developer",
+      "url": "https://aresgroup.tech/",
+      "startDate": "2017-10-01",
+      "endDate": "2018-07-10",
+      "summary": "Built web systems and an interactive map-based monitoring tool, establishing foundational skills in cross-platform UI and data integration.",
+      "highlights": [
+        "Achieved real-time geographic tracking UI, measured by client adoption, by building a Leaflet.js-based monitoring system.",
+        "Achieved delivery of multiple client-facing platforms, measured by sign-offs, by developing PHP and WordPress solutions."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "UPTECMS",
+      "url": "https://www.instagram.com/uptecms_dgc",
+      "area": "Computer Engineering",
+      "studyType": "Bachelor's Degree",
+      "startDate": "2017-10-08",
+      "endDate": "2024-05-18",
+      "score": "16/20 — Completed while working full-time as a software engineer",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Mobile Development",
+      "level": "Intermediate",
+      "keywords": ["Flutter", "Dart", "React Native", "Kotlin Multiplatform", "Cross-Platform", "iOS", "Android", "Offline First", "Clean Architecture", "BLoC", "Provider", "Riverpod"]
+    },
+    {
+      "name": "Backend Engineering",
+      "level": "Advanced",
+      "keywords": ["PHP", "Laravel", "Node.js", "Express", "Spring Boot", "Java", "REST API", "API Design", "Transactional Systems"]
+    },
+    {
+      "name": "Frontend Engineering",
+      "level": "Advanced",
+      "keywords": ["JavaScript", "TypeScript", "Vue.js", "React", "Next.js", "Nuxt.js", "SPA", "SSR", "State Management"]
+    },
+    {
+      "name": "Software Architecture",
+      "level": "Advanced",
+      "keywords": ["Clean Architecture", "SOLID", "Design Patterns", "Scalable Applications", "Technical Leadership"]
+    },
+    {
+      "name": "Databases",
+      "level": "Advanced",
+      "keywords": ["PostgreSQL", "MySQL", "SQL", "Database Design", "Query Optimization"]
+    },
+    {
+      "name": "DevOps & Tooling",
+      "level": "Advanced",
+      "keywords": ["Docker", "Git", "GitHub", "Linux", "CI/CD"]
+    }
+  ],
+  "languages": [
+    { "language": "Spanish", "fluency": "Native" },
+    { "language": "English", "fluency": "Professional Working Proficiency" }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": [
+    {
+      "name": "Aion Money",
+      "isActive": true,
+      "description": "AI-powered personal finance app with intelligent transaction categorization, budgeting, savings goals, recurring payment tracking, and offline-first architecture. Built with Clean Architecture and Flutter.",
+      "highlights": ["Flutter", "Dart", "AI Classification", "Personal Finance", "Offline First", "Cross Platform", "Clean Architecture"],
+      "url": ""
+    },
+    {
+      "name": "Fintro (Venezuela Fintech Forum App)",
+      "isActive": true,
+      "description": "Official mobile app for Venezuela's premier fintech event. Enables attendee networking via presence-based matching, event agenda visualization, speaker sessions, sponsor browsing, and exhibitor stands. Features real-time chat, QR check-in, AI assistant ARA.IA, and WiFi configuration.",
+      "highlights": [
+        "Flutter", "Dart", "PostgreSQL",
+        "Real-time Chat", "Socket.IO",
+        "Networking", "Events", "AI Assistant",
+        "QR Check-in", "Geofencing", "Clean Architecture"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.venezuelafintech.evento"
+    },
+    {
+      "name": "Fintro Admin (Venezuela Fintech Forum)",
+      "isActive": true,
+      "description": "Comprehensive admin dashboard for managing the Venezuela Fintech Forum event. Full CRUD for attendees, speakers, sponsors, stands, sessions, and networking presence configuration. Real-time metrics, push notifications, check-in management, and content moderation.",
+      "highlights": [
+        "Next.js 16", "React 19", "TypeScript",
+        "App Router", "Prisma", "PostgreSQL",
+        "RBAC", "Real-time Dashboard", "Metrics",
+        "Push Notifications", "Event Management"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Histori Studio",
+      "isActive": true,
+      "description": "Business management platform for studios with appointment scheduling, client CRM, and sales tracking — delivering the same UX patterns applied in mobile app development.",
+      "highlights": ["Next.js", "TypeScript", "React", "CRM", "Scheduling", "Automation"],
+      "url": ""
+    },
+    {
+      "name": "BNC Payment Platform",
+      "isActive": true,
+      "description": "Banking payment frontend with real-time transaction processing — directly relevant to mobile payment and fintech app architecture.",
+      "highlights": ["Nuxt.js", "Node.js", "Banking", "Real-Time Transactions", "Financial Services"],
+      "url": ""
+    },
+    {
+      "name": "Corporate ERP (Danube)",
+      "isActive": true,
+      "description": "Enterprise ERP platform demonstrating large-scale architecture skills applicable to complex mobile application design.",
+      "highlights": ["Laravel", "Vue.js", "PostgreSQL", "REST API", "Modular Architecture", "70% Process Optimization"],
+      "url": "https://danube.services/"
+    }
+  ]
+}
